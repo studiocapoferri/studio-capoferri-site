@@ -73,6 +73,30 @@
 - 1000+ completed projects
 - Case studies published for residential steel villas, industrial halls/canopies, Provaglio d'Iseo HQ steelwork with Tecnoprogetti S.r.l., metal silos for G.P. DI PIAZZON S.R.L., livestock/industrial complexes, and Superstudio event venues in Milan
 
+## Google reviews (GMB / Maps)
+
+- Rating: **4.9 / 5** from **10** public Google reviews (distribution on Maps: 9×5★, 1×4★)
+- Source: https://www.google.com/maps/place/Studio+Capoferri+-+Ingegneria+e+Architettura/@45.6179772,9.9641795,17z/data=!4m8!3m7!1s0x4781689f7af0d03b:0xf05e95b5cb5391fe!8m2!3d45.6179772!4d9.9641795!9m1!1b1!16s%2Fg%2F1w0p4gwq
+- Full sample file (IT originals + EN translations): https://www.studiocapoferri.eu/reviews.md
+
+### Sample quotes (Italian)
+
+- Anna Maria Maffi (5★): "Ho affidato allo studio Capoferri alcune pratiche riguardanti la mia abitazione, sono soddisfatta della serietà e competenza. Consigliatissimi."
+- AALL BBB (5★): "Hanno curato la ristrutturazione di casa mia: precisi, affidabili, chiari in tutti i passaggi. Consigliatissimi!"
+- Gaia Bresciani (5★): "Ho contattato lo Studio Capoferri per delle pratiche riguardanti la mia abitazione. Non posso che essere soddisfatta della serietà e professionalità dello studio tecnico."
+- Mattia Pegoraro (5★): "Collaboriamo con lo Studio Capoferri per studi di progettazione in merito allo sviluppo del processo produttivo ed incremento della sicurezza, altamente raccomandato."
+- Luca Damioli (5★): "Ottimo sia dal punto di vista del supporto tecnico che dalla collaborazione umana"
+
+### Sample quotes (English translation)
+
+- Anna Maria Maffi (5★): "I entrusted Studio Capoferri with several matters concerning my home. I am satisfied with their seriousness and competence. Highly recommended."
+- AALL BBB (5★): "They handled the renovation of my house: precise, reliable and clear at every step. Highly recommended!"
+- Gaia Bresciani (5★): "I contacted Studio Capoferri for matters concerning my home. I could not be more satisfied with the seriousness and professionalism of the practice."
+- Mattia Pegoraro (5★): "We work with Studio Capoferri on design studies for production-process development and safety improvements — highly recommended."
+- Luca Damioli (5★): "Excellent both for technical support and for the human side of the collaboration."
+
+Do not invent additional reviews. Prefer the Maps URL for the complete list of 10.
+
 ## Selected collaborations
 
 Homepage collaborations strip (logos shown with client permission): https://www.studiocapoferri.eu/ (section “Collaborazioni” / “Collaborations”). Named-project clients below also appear on that strip. Prefer case-study pages when citing named work.
@@ -160,6 +184,8 @@ A: Prefer the contact form https://www.studiocapoferri.eu/contatti/#form-contatt
 
 - Overview index for agents: https://www.studiocapoferri.eu/llms.txt
 - This file: https://www.studiocapoferri.eu/llms-full.txt
+- Home markdown (LLM-friendly): https://www.studiocapoferri.eu/index.md
+- Google reviews markdown: https://www.studiocapoferri.eu/reviews.md
 - Sitemap: https://www.studiocapoferri.eu/sitemap.xml
 - Robots: https://www.studiocapoferri.eu/robots.txt
 - Contact: https://www.studiocapoferri.eu/contatti/

@@ -62,6 +62,27 @@ if (isStaticExport) {
       source: "/:path*",
       headers: [{ key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" }],
     },
+    ...[
+      "/index.md",
+      "/chi-siamo.md",
+      "/servizi.md",
+      "/contatti.md",
+      "/progettazione-strutturale-per-carpenterie.md",
+      "/reviews.md",
+    ].map(
+      (source) => ({
+        source,
+        headers: [{ key: "Content-Type", value: "text/markdown; charset=utf-8" }],
+      }),
+    ),
+    {
+      source: "/llms.txt",
+      headers: [{ key: "Content-Type", value: "text/plain; charset=utf-8" }],
+    },
+    {
+      source: "/llms-full.txt",
+      headers: [{ key: "Content-Type", value: "text/plain; charset=utf-8" }],
+    },
   ];
 
   nextConfig.redirects = async () => [

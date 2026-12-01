@@ -8,6 +8,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SkipLink } from "@/components/SkipLink";
 import { fontDisplay, fontSans } from "@/lib/fonts";
+import { gmbAggregateRatingJsonLd } from "@/lib/gmb-reviews";
 import { offerCatalogJsonLd, organizationId } from "@/lib/jsonld";
 import { defaultOgImage } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -62,6 +63,7 @@ export const metadata: Metadata = {
     shortcut: "/favicon.ico",
     apple: [{ url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" }],
   },
+  manifest: "/site.webmanifest",
   robots: { index: true, follow: true },
   verification: { google: "DMhu8zo7VvJIGjVKh3LMDhcxJs174oNCUb41rzZNTCA" },
   other: { "theme-color": "#1c1e21" },
@@ -124,6 +126,7 @@ const localBusinessJsonLd = {
   ],
   availableLanguage: ["Italian", "English"],
   sameAs: [site.linkedin, site.mapsUrl],
+  aggregateRating: gmbAggregateRatingJsonLd(),
   knowsAbout: [
     "Structural engineering",
     "Steel structures",
@@ -172,6 +175,8 @@ export default function RootLayout({
         <meta httpEquiv="Content-Security-Policy" content="upgrade-insecure-requests" />
         <link rel="describedby" href="/llms.txt" title="LLM / agent site overview" />
         <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM full entity brief" />
+        <link rel="alternate" type="text/markdown" href="/index.md" title="Home (Markdown for AI)" />
+        <link rel="alternate" type="text/markdown" href="/reviews.md" title="Google reviews (Markdown for AI)" />
         <script
           dangerouslySetInnerHTML={{
             __html:

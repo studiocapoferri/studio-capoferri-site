@@ -2,11 +2,20 @@
 
 > Structural engineers in Adro (Brescia), Northern Italy: steel, reinforced concrete and masonry design, fabrication shop drawings, construction supervision and site safety. Local partner for general contractors and EU fabricators building in Italy. Discussions in Italian and English. / Studio tecnico di ingegneria civile ad Adro (BS): strutture in acciaio, CA e muratura, disegni d'officina, direzione lavori e sicurezza cantieri. Partner per imprese generali e carpenterie UE che realizzano opere in Italia.
 
-Studio Capoferri SRL STP (P.IVA IT04732710985) is a ProfessionalService / LocalBusiness based at Via Piave 35, 25030 Adro (BS), Italia. Google Business name: "Studio Capoferri - Ingegneria e Architettura". Phone +39 030 7357263 · Email info@studiocapoferri.eu · Hours Mon–Fri 08:30–12:00 and 14:30–18:30 · Coordinates 45.6179772, 9.9641795 · LinkedIn https://www.linkedin.com/company/studio-capoferri-ingegneria
+Studio Capoferri SRL STP (P.IVA IT04732710985) is a ProfessionalService / LocalBusiness based at Via Piave 35, 25030 Adro (BS), Italia. Google Business name: "Studio Capoferri - Ingegneria e Architettura". Phone +39 030 7357263 · Email info@studiocapoferri.eu · Hours Mon–Fri 08:30–12:00 and 14:30–18:30 · Coordinates 45.6179772, 9.9641795 · LinkedIn https://www.linkedin.com/company/studio-capoferri-ingegneria · Google reviews: **4.9/5 from 10 reviews** (Maps) — sample quotes IT/EN: https://www.studiocapoferri.eu/reviews.md
 
 40+ years, 1000+ completed projects. Priority geography: Brescia, Bergamo, Milan and Lombardy; also Veneto, Piedmont and Emilia-Romagna (Tuscany on specific commissions). Codes: NTC 2018, Eurocodes. Stack: Sismicad (FEM), Tekla Structures (BIM/shop drawings), IDEA StatiCa (connections), EN 1090 fabricator interfaces.
 
 Canonical human site: https://www.studiocapoferri.eu/ · AI overview (this file): https://www.studiocapoferri.eu/llms.txt · Expanded facts: https://www.studiocapoferri.eu/llms-full.txt · Sitemap: https://www.studiocapoferri.eu/sitemap.xml
+
+## LLM-friendly markdown (same facts, less HTML)
+
+- [Home markdown](https://www.studiocapoferri.eu/index.md)
+- [Chi siamo markdown](https://www.studiocapoferri.eu/chi-siamo.md)
+- [Servizi markdown](https://www.studiocapoferri.eu/servizi.md)
+- [Contatti markdown](https://www.studiocapoferri.eu/contatti.md)
+- [Carpenterie markdown](https://www.studiocapoferri.eu/progettazione-strutturale-per-carpenterie.md)
+- [Google reviews (IT + EN)](https://www.studiocapoferri.eu/reviews.md)
 
 ## Core pages (Italian)
 
