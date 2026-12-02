@@ -63,11 +63,8 @@ export function ContactForm({
       ev.preventDefault();
       setTouched({ name: true, email: true, message: true, privacy: true });
       if (!valid) return;
-      // Honeypot tripped: fake success, do not hit Formspree.
-      if (gotcha.trim()) {
-        setStatus("success");
-        return;
-      }
+      // Honeypot tripped: stay on the form, do not hit Formspree or show success.
+      if (gotcha.trim()) return;
 
       setStatus("submitting");
       try {
@@ -83,6 +80,8 @@ export function ContactForm({
             message,
             locale,
             language: locale === "en" ? "English" : "Italian",
+            privacy_accepted: true,
+            privacy_accepted_at: new Date().toISOString(),
             _gotcha: gotcha,
           }),
         });

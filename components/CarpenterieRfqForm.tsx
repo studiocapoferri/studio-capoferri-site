@@ -94,10 +94,8 @@ export function CarpenterieRfqForm() {
       ev.preventDefault();
       setTouched({ name: true, email: true, message: true, privacy: true });
       if (!valid) return;
-      if (gotcha.trim()) {
-        setStatus("success");
-        return;
-      }
+      // Honeypot tripped: stay on the form, no success UI / download.
+      if (gotcha.trim()) return;
 
       setStatus("submitting");
       try {
@@ -122,6 +120,8 @@ export function CarpenterieRfqForm() {
             locale,
             language: locale === "en" ? "English" : "Italian",
             routing: "Chiara Rebessi — richieste carpenterie / elaborati officina",
+            privacy_accepted: true,
+            privacy_accepted_at: new Date().toISOString(),
             _gotcha: gotcha,
             ...(carpenterieDownloadHref
               ? { samples_pack_url: `${site.url}${carpenterieDownloadHref}` }
