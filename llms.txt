@@ -6,7 +6,7 @@ Studio Capoferri SRL STP (P.IVA IT04732710985) is a ProfessionalService / LocalB
 
 40+ years, 1000+ completed projects. Priority geography: Brescia, Bergamo, Milan and Lombardy; also Veneto, Piedmont and Emilia-Romagna (Tuscany on specific commissions). Codes: NTC 2018, Eurocodes. Stack: Sismicad (FEM), Tekla Structures (BIM/shop drawings), IDEA StatiCa (connections), EN 1090 fabricator interfaces.
 
-Canonical human site: https://www.studiocapoferri.eu/ · AI overview (this file): https://www.studiocapoferri.eu/llms.txt · Expanded facts: https://www.studiocapoferri.eu/llms-full.txt · Sitemap: https://www.studiocapoferri.eu/sitemap.xml
+Canonical human site: https://www.studiocapoferri.eu/ · AI overview (this file): https://www.studiocapoferri.eu/llms.txt · Expanded facts: https://www.studiocapoferri.eu/llms-full.txt
 
 ## LLM-friendly markdown (same facts, less HTML)
 
@@ -89,4 +89,3 @@ Homepage collaboration logos (permission-based strip, not full project claims): 
 
 - [llms-full.txt](https://www.studiocapoferri.eu/llms-full.txt): Longer entity sheet, FAQ-style facts, selected collaborations (named clients + case-study links) and citation-ready NAP for agents
 - [Privacy policy](https://www.studiocapoferri.eu/privacy-policy/): GDPR / cookie notice — EN: https://www.studiocapoferri.eu/en/privacy-policy/
-- [Sitemap](https://www.studiocapoferri.eu/sitemap.xml): Full URL inventory for crawlers

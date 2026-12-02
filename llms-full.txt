@@ -193,7 +193,6 @@ A: Prefer the contact form https://www.studiocapoferri.eu/contatti/#form-contatt
 - Home markdown (LLM-friendly): https://www.studiocapoferri.eu/index.md
 - Google reviews markdown: https://www.studiocapoferri.eu/reviews.md
 - Technical notes (LinkedIn insights, markdown): https://www.studiocapoferri.eu/insights.md
-- Sitemap: https://www.studiocapoferri.eu/sitemap.xml
 - Robots: https://www.studiocapoferri.eu/robots.txt
 - Contact: https://www.studiocapoferri.eu/contatti/
 - GC landing IT: https://www.studiocapoferri.eu/progettazione-strutturale-per-general-contractor/

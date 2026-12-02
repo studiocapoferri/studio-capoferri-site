@@ -1,10 +1,9 @@
 import type { MetadataRoute } from "next";
-import { site } from "@/lib/site";
 
 export const dynamic = "force-static";
 
 /**
- * Allineato a Studio Pagnoni: Allow ampio, Googlebot esplicito, Sitemap assoluta.
+ * Allineato a Studio Pagnoni: Allow ampio, Googlebot esplicito.
  * Gli hreflang restano nei metadata; non nel robots.
  */
 export default function robots(): MetadataRoute.Robots {
@@ -84,7 +83,5 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    // Dual sitemap URLs: GSC sometimes never recovers from a stuck "Couldn't fetch" on /sitemap.xml.
-    sitemap: [`${site.url}/sitemap.xml`, `${site.url}/sitemap-pages.xml`],
   };
 }

@@ -2,20 +2,20 @@
  * Sincronizza contenuti statici per Next.js:
  * - assets/ → public/assets/
  * - llms.txt / llms-full.txt / CNAME se presenti (robots è generato da app/robots.ts)
- * - sitemap.xml statica stile Pagnoni (generate-sitemap.cjs)
  */
-const { spawnSync } = require("child_process");
 const fs = require("fs");
 const path = require("path");
 
 const root = path.join(__dirname, "..");
 
-const sitemapGen = spawnSync(process.execPath, [path.join(__dirname, "generate-sitemap.cjs")], {
-  stdio: "inherit",
-  env: process.env,
-});
-if (sitemapGen.status !== 0) {
-  process.exit(sitemapGen.status ?? 1);
+for (const stale of ["sitemap.xml", "sitemap-pages.xml"]) {
+  for (const dir of [root, path.join(root, "public")]) {
+    const p = path.join(dir, stale);
+    if (fs.existsSync(p)) {
+      fs.unlinkSync(p);
+      console.log(`[sync-static] rimosso ${path.relative(root, p)}`);
+    }
+  }
 }
 
 const assetsSrc = path.join(root, "assets");
