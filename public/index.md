@@ -38,6 +38,7 @@ NTC 2018 and Eurocodes.
 
 - [Home (HTML)](https://www.studiocapoferri.eu/)
 - [Google reviews (IT + EN)](https://www.studiocapoferri.eu/reviews.md)
+- [Technical notes / LinkedIn insights](https://www.studiocapoferri.eu/insights.md)
 - [About](https://www.studiocapoferri.eu/chi-siamo/) · [About markdown](https://www.studiocapoferri.eu/chi-siamo.md)
 - [Services](https://www.studiocapoferri.eu/servizi/) · [Services markdown](https://www.studiocapoferri.eu/servizi.md)
 - [Contact](https://www.studiocapoferri.eu/contatti/) · [Contact markdown](https://www.studiocapoferri.eu/contatti.md)

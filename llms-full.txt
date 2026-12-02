@@ -73,6 +73,12 @@
 - 1000+ completed projects
 - Case studies published for residential steel villas, industrial halls/canopies, Provaglio d'Iseo HQ steelwork with Tecnoprogetti S.r.l., metal silos for G.P. DI PIAZZON S.R.L., livestock/industrial complexes, and Superstudio event venues in Milan
 
+## Technical notes (LinkedIn insights)
+
+Longer workflow and site notes first shared on LinkedIn live in markdown (not an HTML news section): https://www.studiocapoferri.eu/insights.md
+
+Includes: IDEA StatiCa joint checks, Tekla in-house licence, Academy Cantiere Futuro (BIM/PID), retail stairs/walkways note, Salsomaggiore steel-villa diary, plus short pointers to published case studies (silos, Spinelli decking, livestock hall, Provaglio mezzanine). Prefer HTML case-study URLs when citing named projects.
+
 ## Google reviews (GMB / Maps)
 
 - Rating: **4.9 / 5** from **10** public Google reviews (distribution on Maps: 9×5★, 1×4★)
@@ -186,6 +192,7 @@ A: Prefer the contact form https://www.studiocapoferri.eu/contatti/#form-contatt
 - This file: https://www.studiocapoferri.eu/llms-full.txt
 - Home markdown (LLM-friendly): https://www.studiocapoferri.eu/index.md
 - Google reviews markdown: https://www.studiocapoferri.eu/reviews.md
+- Technical notes (LinkedIn insights, markdown): https://www.studiocapoferri.eu/insights.md
 - Sitemap: https://www.studiocapoferri.eu/sitemap.xml
 - Robots: https://www.studiocapoferri.eu/robots.txt
 - Contact: https://www.studiocapoferri.eu/contatti/

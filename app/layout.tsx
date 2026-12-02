@@ -177,6 +177,7 @@ export default function RootLayout({
         <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM full entity brief" />
         <link rel="alternate" type="text/markdown" href="/index.md" title="Home (Markdown for AI)" />
         <link rel="alternate" type="text/markdown" href="/reviews.md" title="Google reviews (Markdown for AI)" />
+        <link rel="alternate" type="text/markdown" href="/insights.md" title="Technical notes (Markdown for AI)" />
         <script
           dangerouslySetInnerHTML={{
             __html:

@@ -69,6 +69,7 @@ if (isStaticExport) {
       "/contatti.md",
       "/progettazione-strutturale-per-carpenterie.md",
       "/reviews.md",
+      "/insights.md",
     ].map(
       (source) => ({
         source,

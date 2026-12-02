@@ -16,6 +16,7 @@ Canonical human site: https://www.studiocapoferri.eu/ · AI overview (this file)
 - [Contatti markdown](https://www.studiocapoferri.eu/contatti.md)
 - [Carpenterie markdown](https://www.studiocapoferri.eu/progettazione-strutturale-per-carpenterie.md)
 - [Google reviews (IT + EN)](https://www.studiocapoferri.eu/reviews.md)
+- [Technical notes / LinkedIn insights](https://www.studiocapoferri.eu/insights.md): IDEA StatiCa, Tekla, site diaries, event notes (no HTML news mirror)
 
 ## Core pages (Italian)
 
