@@ -38,7 +38,7 @@ export const homeChiSiamo: { title: string; blocks: homeChiSiamoBlock[] } = {
           sull&apos;industriale: ville e case in acciaio, capannoni, silos, sopraelevazioni, carpenterie, interventi su
           esistenti.
           Sede ad Adro; commesse in Lombardia (Brescia, Bergamo, Milano) e nelle regioni vicine. Progettazione antincendio
-          quando il brief lo chiede.
+          quando serve.
         </>
       ),
       textMobile: (
@@ -104,7 +104,7 @@ export const certifications = [
   },
   {
     title: "Software professionali",
-    text: "Sismicad per il calcolo FEM; licenze ufficiali Tekla Structures (BIM e elaborati d'officina) e IDEA StatiCa (verifica nodi e connessioni).",
+    text: "Sismicad per il calcolo FEM; Tekla Structures (BIM e elaborati d'officina) e IDEA StatiCa (verifica nodi e connessioni).",
   },
 ] as const;
 

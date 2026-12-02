@@ -1,8 +1,8 @@
-# Chi siamo — Studio Capoferri
+﻿# Chi siamo — Studio Capoferri
 
 > Studio di progettazione strutturale ad Adro (Brescia). Acciaio, cemento armato e muratura per imprese generali, carpenterie e studi tecnici.
 
-HTML: https://www.studiocapoferri.eu/chi-siamo/  
+HTML: https://www.studiocapoferri.eu/chi-siamo/ 
 English: https://www.studiocapoferri.eu/en/about/
 
 ## Profile
@@ -16,8 +16,8 @@ Public team bios are on the HTML page. Roles include structural civil engineers,
 ## Stack
 
 - Sismicad — FEM structural analysis (NTC / Eurocodes)
-- Tekla Structures — BIM and fabrication drawings (official licence)
-- IDEA StatiCa — connections and critical details (official licence)
+- Tekla Structures — BIM and fabrication drawings
+- IDEA StatiCa — connections and critical details
 
 ## Related
 

@@ -1,4 +1,4 @@
-# Studio Capoferri
+﻿# Studio Capoferri
 
 > Structural engineers in Adro (Brescia), Northern Italy. Steel, reinforced concrete and masonry: calculations, fabrication shop drawings, construction supervision and site safety. Italian and English.
 
@@ -16,8 +16,8 @@
 
 - Structural design (acciaio, cemento armato, muratura)
 - FEM analysis (Sismicad)
-- BIM / shop drawings (Tekla Structures, official licence)
-- Connection and detail checks (IDEA StatiCa, official licence)
+- BIM / shop drawings (Tekla Structures)
+- Connection and detail checks (IDEA StatiCa)
 - Construction supervision (direzione lavori)
 - Site safety coordination (CSP/CSE)
 - Architecture and planning when the brief requires it

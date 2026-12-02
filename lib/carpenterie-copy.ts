@@ -25,8 +25,8 @@ export const carpenterieCopy = {
         heading: "Cosa possiamo seguire per voi",
         items: [
           ["Calcolo strutturale", "Relazioni e elaborati secondo NTC / Eurocodici con Sismicad."],
-          ["Modello 3D", "Modellazione per officina in Tekla Structures (licenza ufficiale)."],
-          ["Nodi e connessioni", "Verifica FEM di giunti e dettagli critici con IDEA StatiCa (licenza ufficiale)."],
+          ["Modello 3D", "Modellazione per officina in Tekla Structures."],
+          ["Nodi e connessioni", "Verifica FEM di giunti e dettagli critici con IDEA StatiCa."],
           ["Disegni d'officina", "Disegni di montaggio, assemblaggi e file NC (controllo numerico)."],
           ["Continuità", "Rapporto di partner su più commesse, non solo un singolo incarico isolato."],
         ],
@@ -76,7 +76,7 @@ export const carpenterieCopy = {
         id: "come-lavoriamo",
         heading: "Come lavoriamo con l'officina",
         body: [
-          "Voi restate il riferimento per produzione e, tipicamente, per direzione lavori e pratiche verso committenza e enti. Noi consegniamo il pacchetto progettuale e costruttivo necessario a fabbricare e montare in sicurezza: Sismicad per il calcolo, Tekla Structures e IDEA StatiCa (licenze ufficiali) per modello, officina e nodi critici.",
+          "Voi restate il riferimento per produzione e, tipicamente, per direzione lavori e pratiche verso committenza e enti. Noi consegniamo il pacchetto progettuale e costruttivo necessario a fabbricare e montare in sicurezza: Sismicad per il calcolo, Tekla Structures e IDEA StatiCa per modello, officina e nodi critici.",
           "Lavoriamo soprattutto con officine in Lombardia (Brescia, Bergamo, Milano) e su commesse in Veneto, Piemonte ed Emilia-Romagna. Se l'officina non usa Tekla, gli elaborati restano leggibili in PDF/DWG standard.",
         ],
       },
@@ -89,7 +89,7 @@ export const carpenterieCopy = {
       ],
       [
         "Lavorate con Tekla?",
-        "Sì: usiamo Tekla Structures con licenza ufficiale per modellazione e elaborati d'officina. Il calcolo strutturale è su Sismicad; per i nodi critici integriamo IDEA StatiCa (licenza ufficiale).",
+        "Sì: usiamo Tekla Structures per modellazione e elaborati d'officina. Il calcolo strutturale è su Sismicad; per i nodi critici integriamo IDEA StatiCa.",
       ],
       [
         "Consegnate anche il modello Tekla?",
@@ -159,8 +159,8 @@ export const carpenterieCopy = {
         heading: "What we can cover for you",
         items: [
           ["Structural analysis", "Reports and drawings to NTC / Eurocodes with Sismicad."],
-          ["3D model", "Workshop modelling in Tekla Structures (official licence)."],
-          ["Connections and details", "Local FEM checks on joints and critical details with IDEA StatiCa (official licence)."],
+          ["3D model", "Workshop modelling in Tekla Structures."],
+          ["Connections and details", "Local FEM checks on joints and critical details with IDEA StatiCa."],
           ["Shop drawings", "General arrangement drawings, assemblies and NC files (numerical control)."],
           ["Ongoing partner", "A working relationship across jobs, not only one-off commissions."],
         ],
@@ -210,7 +210,7 @@ export const carpenterieCopy = {
         id: "how-we-work",
         heading: "How we work with the workshop",
         body: [
-          "You typically remain the lead for fabrication and often for site supervision and filings. We deliver the design and fabrication package needed to manufacture and erect safely: Sismicad for analysis, Tekla Structures and IDEA StatiCa (official licences) for modelling, shop drawings and critical connections.",
+          "You typically remain the lead for fabrication and often for site supervision and filings. We deliver the design and fabrication package needed to manufacture and erect safely: Sismicad for analysis, Tekla Structures and IDEA StatiCa for modelling, shop drawings and critical connections.",
           "We work mainly with fabricators in Lombardy (Brescia, Bergamo, Milan) and on jobs in Veneto, Piedmont and Emilia-Romagna. If the workshop does not use Tekla, deliverables remain readable as standard PDF/DWG.",
         ],
       },
@@ -223,7 +223,7 @@ export const carpenterieCopy = {
       ],
       [
         "Do you work in Tekla?",
-        "Yes — we use Tekla Structures with an official licence for modelling and fabrication drawings. Structural analysis runs in Sismicad; for critical connections we integrate IDEA StatiCa (official licence).",
+        "Yes — we use Tekla Structures for modelling and fabrication drawings. Structural analysis runs in Sismicad; for critical connections we integrate IDEA StatiCa.",
       ],
       [
         "Do you also deliver the Tekla model?",

@@ -1,15 +1,15 @@
-# Progettazione strutturale per carpenterie metalliche
+﻿# Progettazione strutturale per carpenterie metalliche
 
 > Partner di progettazione per officine certificate EN 1090: calcolo, modello 3D Tekla, verifiche nodi IDEA StatiCa, disegni d'officina (assemblaggi e file NC).
 
-HTML: https://www.studiocapoferri.eu/progettazione-strutturale-per-carpenterie/  
+HTML: https://www.studiocapoferri.eu/progettazione-strutturale-per-carpenterie/ 
 English: https://www.studiocapoferri.eu/en/structural-design-for-steel-fabricators/
 
 ## What we deliver
 
 1. Structural analysis with Sismicad (NTC / Eurocodes)
-2. Workshop modelling in Tekla Structures (official licence)
-3. Critical connection checks with IDEA StatiCa (official licence)
+2. Workshop modelling in Tekla Structures
+3. Critical connection checks with IDEA StatiCa
 4. Shop drawings: assemblies, erection drawings, material lists, NC-oriented data where needed
 5. Optional Tekla model handover when the workshop uses Tekla in production
 

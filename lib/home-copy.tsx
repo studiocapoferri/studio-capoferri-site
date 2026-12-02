@@ -78,7 +78,7 @@ export const homeCopy = {
           <>
             Mostly residential and industrial work: steel houses and villas, halls, silos, vertical extensions, steelwork
             and interventions on existing buildings. Based in Adro; commissions across Lombardy (Brescia, Bergamo, Milan)
-            and neighbouring regions. Fire design when the brief asks for it.
+            and neighbouring regions. Fire design when the project needs it.
           </>
         ),
         image: "cantiere",
@@ -121,7 +121,7 @@ export const homeCopy = {
       ["Energy certification", "Energy certification services for issuing Building Energy Performance Certificates (APE)"],
       [
         "Professional software",
-        "Sismicad for FEM analysis; official licences for Tekla Structures (BIM and fabrication drawings) and IDEA StatiCa (connection and detail checks).",
+        "Sismicad for FEM analysis; Tekla Structures (BIM and fabrication drawings) and IDEA StatiCa (connection and detail checks).",
       ],
     ] as [string, string][],
     zoneTitle: "Where we work",

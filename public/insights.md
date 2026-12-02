@@ -1,4 +1,4 @@
-# Technical notes — Studio Capoferri
+﻿# Technical notes — Studio Capoferri
 
 > Machine-readable notes first published on the studio LinkedIn. No HTML news section: this file is the site-side home for that content. Where a full case study already exists, prefer the HTML project page and use the short note here only for extra detail.
 
@@ -47,7 +47,7 @@ Related HTML: [Services](https://www.studiocapoferri.eu/servizi/) · [Fabricator
 
 ### Tekla Structures as an in-house licence
 
-Studio Capoferri has integrated **Tekla Structures** (Trimble) into its stable workflow as an official in-house licence — not only via external resources.
+Studio Capoferri has integrated **Tekla Structures** (Trimble) into its stable workflow as an in-house licence — not only via external resources.
 
 Goal: full control, speed and millimetre-level precision on BIM from model to site, with fewer hand-offs. Training / supply context mentioned publicly with Harpaceas.
 

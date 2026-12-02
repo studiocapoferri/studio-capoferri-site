@@ -27,11 +27,11 @@ export const servicesCopy = {
           ],
           [
             "Verifica nodi e connessioni (IDEA StatiCa)",
-            "Analisi FEM locale con IDEA StatiCa (licenza ufficiale): giunti, piastre di ancoraggio, connessioni e componenti critici (anche ancoraggi per shock transmitter).",
+            "Analisi FEM locale con IDEA StatiCa: giunti, piastre di ancoraggio, connessioni e componenti critici (anche ancoraggi per shock transmitter).",
           ],
           [
             "Modellazione BIM (Tekla Structures)",
-            "Modello 3D/BIM con Tekla Structures (licenza ufficiale): coordinamento, controllo interferenze, elaborati d'officina e scambio dati con committente e impresa.",
+            "Modello 3D/BIM con Tekla Structures: coordinamento, controllo interferenze, elaborati d'officina e scambio dati con committente e impresa.",
           ],
           [
             "Progettazione in condizioni di incendio",
@@ -181,7 +181,7 @@ export const servicesCopy = {
       ],
       [
         "Con quali software lavorate?",
-        "Sismicad per il calcolo FEM e le verifiche normative; licenze ufficiali Tekla Structures per modellazione BIM ed elaborati d'officina, e IDEA StatiCa per la verifica FEM di nodi, connessioni e dettagli critici.",
+        "Sismicad per il calcolo FEM e le verifiche normative; Tekla Structures per modellazione BIM ed elaborati d'officina, e IDEA StatiCa per la verifica FEM di nodi, connessioni e dettagli critici.",
       ],
       [
         "Progettate silos metallici?",
@@ -223,11 +223,11 @@ export const servicesCopy = {
           ],
           [
             "Connection and detail checks (IDEA StatiCa)",
-            "Local FEM analysis with IDEA StatiCa (official licence): joints, base plates, connections and critical details (including shock-transmitter anchors).",
+            "Local FEM analysis with IDEA StatiCa: joints, base plates, connections and critical details (including shock-transmitter anchors).",
           ],
           [
             "BIM modelling (Tekla Structures)",
-            "3D/BIM modelling with Tekla Structures (official licence): coordination, clash detection, fabrication drawings and data exchange with client and contractor.",
+            "3D/BIM modelling with Tekla Structures: coordination, clash detection, fabrication drawings and data exchange with client and contractor.",
           ],
           [
             "Design in fire conditions",
@@ -377,7 +377,7 @@ export const servicesCopy = {
       ],
       [
         "Which software do you use?",
-        "Sismicad for FEM analysis and code checks; official licences for Tekla Structures (BIM modelling and fabrication drawings) and IDEA StatiCa (FEM checks on connections, joints and critical details).",
+        "Sismicad for FEM analysis and code checks; Tekla Structures (BIM modelling and fabrication drawings) and IDEA StatiCa (FEM checks on connections, joints and critical details).",
       ],
       [
         "Do you design metal silos?",

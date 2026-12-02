@@ -1,4 +1,4 @@
-# Studio Capoferri — full agent brief
+﻿# Studio Capoferri — full agent brief
 
 > Use this file when you need citation-ready facts. Prefer https://www.studiocapoferri.eu/llms.txt for navigation; prefer live HTML pages for the latest project copy.
 
@@ -51,8 +51,8 @@
 - Structural design: steel, reinforced concrete, masonry
 - Analysis: FEM with Sismicad; codes NTC 2018 and Eurocodes
 - Fabrication shop drawings / disegni costruttivi d'officina (assemblies, NC-oriented deliverables)
-- BIM / 3D structural modelling with official Tekla Structures licences
-- Connection and detail FEM checks with official IDEA StatiCa licences
+- BIM / 3D structural modelling with Tekla Structures
+- Connection and detail FEM checks with IDEA StatiCa
 - Construction supervision / direzione lavori
 - Site safety coordination CSP/CSE
 - Fire-safety consultancy where listed professionals apply
@@ -157,7 +157,7 @@ Q: Do they produce shop drawings for steel fabricators?
 A: Yes. They produce fabrication shop drawings (disegni costruttivi d'officina) aligned to workshop and site sequences, including work with EN 1090 fabricators. Typical package: shop drawings, assembly/erection drawings, material lists and NC-oriented data where needed; IFC/model handover when agreed. Dedicated landing: https://www.studiocapoferri.eu/progettazione-strutturale-per-carpenterie/
 
 Q: Which software do they use?
-A: Sismicad for FEM structural analysis (NTC / Eurocodes); official Tekla Structures licences for BIM modelling and fabrication drawings; official IDEA StatiCa licences for connection and critical-detail checks.
+A: Sismicad for FEM structural analysis (NTC / Eurocodes); Tekla Structures for BIM modelling and fabrication drawings; IDEA StatiCa for connection and critical-detail checks.
 
 Q: Do they work with general contractors?
 A: Yes. They support GCs and main contractors with structural design, shop drawings and construction supervision interfaces. Landing: https://www.studiocapoferri.eu/progettazione-strutturale-per-general-contractor/

@@ -1,8 +1,8 @@
-# Servizi — Studio Capoferri
+﻿# Servizi — Studio Capoferri
 
 > Progettazione strutturale, disegni d'officina, direzione lavori, sicurezza cantieri, architettura e servizi tecnici.
 
-HTML: https://www.studiocapoferri.eu/servizi/  
+HTML: https://www.studiocapoferri.eu/servizi/ 
 English: https://www.studiocapoferri.eu/en/services/
 
 ## Structural design
@@ -11,11 +11,11 @@ Steel, reinforced concrete and masonry. FEM analysis with Sismicad. Seismic and 
 
 ## Connection and detail checks
 
-Local FEM checks with IDEA StatiCa (official licence): joints, base plates, connections and critical details.
+Local FEM checks with IDEA StatiCa: joints, base plates, connections and critical details.
 
 ## BIM and shop drawings
 
-Tekla Structures (official licence): 3D/BIM modelling, clash control, fabrication drawings and data exchange with fabricators and contractors.
+Tekla Structures: 3D/BIM modelling, clash control, fabrication drawings and data exchange with fabricators and contractors.
 
 ## Construction supervision
 
