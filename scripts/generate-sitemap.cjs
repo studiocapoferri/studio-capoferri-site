@@ -134,8 +134,13 @@ ${chunks.join("\n")}
 </urlset>
 `;
 
-for (const dest of [path.join(root, "sitemap.xml"), path.join(root, "public", "sitemap.xml")]) {
-  fs.mkdirSync(path.dirname(dest), { recursive: true });
-  fs.writeFileSync(dest, xml, "utf8");
-  console.log(`[generate-sitemap] ${path.relative(root, dest)} (${chunks.length} URL)`);
+/** Also emit an alternate filename: GSC often sticks on "Couldn't fetch" for /sitemap.xml. */
+const names = ["sitemap.xml", "sitemap-pages.xml"];
+for (const name of names) {
+  for (const dir of [root, path.join(root, "public")]) {
+    const dest = path.join(dir, name);
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.writeFileSync(dest, xml, "utf8");
+    console.log(`[generate-sitemap] ${path.relative(root, dest)} (${chunks.length} URL)`);
+  }
 }

@@ -84,6 +84,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: `${site.url}/sitemap.xml`,
+    // Dual sitemap URLs: GSC sometimes never recovers from a stuck "Couldn't fetch" on /sitemap.xml.
+    sitemap: [`${site.url}/sitemap.xml`, `${site.url}/sitemap-pages.xml`],
   };
 }
