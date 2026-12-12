@@ -72,6 +72,15 @@ export const projectCategories: Record<
     ),
     cases: [
       {
+        slug: "tralicci-pali-telecomunicazioni",
+        title: "Tralicci e pali per telecomunicazioni",
+        caption: "Tralicci e pali per telecomunicazioni",
+        cover:
+          "/assets/industriale/tralicci-pali-telecomunicazioni/montaggio-traliccio-reticolare-telecomunicazioni.webp",
+        alt: "Montaggio di traliccio reticolare in acciaio per telecomunicazioni, progettazione strutturale Studio Capoferri",
+        href: "/progetti/industriali/tralicci-pali-telecomunicazioni",
+      },
+      {
         slug: "silos-metallici",
         title: "Silos metallici",
         caption: "Silos metallici",
@@ -129,15 +138,6 @@ export const projectCategories: Record<
           "/assets/industriale/lamiere-da-getto-spinelli/prova-carico-lamiera-getto-spinelli.webp",
         alt: "Prova di carico su lamiera da getto in acciaio con solaio collaborante, Adro (BS)",
         href: "/progetti/industriali/lamiere-da-getto-spinelli",
-      },
-      {
-        slug: "tralicci-pali-telecomunicazioni",
-        title: "Tralicci e pali per telecomunicazioni",
-        caption: "Tralicci e pali per telecomunicazioni",
-        cover:
-          "/assets/industriale/tralicci-pali-telecomunicazioni/montaggio-traliccio-reticolare-telecomunicazioni.webp",
-        alt: "Montaggio di traliccio reticolare in acciaio per telecomunicazioni, progettazione strutturale Studio Capoferri",
-        href: "/progetti/industriali/tralicci-pali-telecomunicazioni",
       },
     ],
   },
