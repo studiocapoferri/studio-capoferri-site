@@ -617,5 +617,100 @@ export const industrialiCaseStudies = {
       },
     ],
   },
+  "industriali/tralicci-pali-telecomunicazioni": {
+    metaTitle: "Tralicci e pali per telecomunicazioni",
+    metaDescription:
+      "Progettazione strutturale di tralicci reticolari e pali metallici per antenne e telecomunicazioni: vento, spostamenti in sommità, fondazioni e montaggio. Studio Capoferri.",
+    heading: "Tralicci e pali per telecomunicazioni",
+    en: {
+      heading: "Telecom steel towers and poles",
+      metaDescription:
+        "Structural design of lattice towers and steel poles for antennas and telecom equipment: wind, top displacements, foundations and erection. Studio Capoferri.",
+      body: [
+        "Across several telecommunications commissions, Studio Capoferri handled the structural design of lattice towers and steel poles supporting antennas and transmission equipment, installed both on the ground and on the roofs of existing buildings.",
+        "These slender structures need careful assessment of wind action, including the contribution of equipment mounted at different heights. Controlling displacements and rotations at the top is essential for the correct operation and alignment of the transmission systems.",
+        "Particular attention goes to bolted and welded connections, anchorage systems and reinforced-concrete foundations, taking into account fabrication, transport and site erection.",
+      ],
+      bullets: [
+        ["Wind and equipment loads", "global analysis including antennas and devices at height."],
+        ["Top displacements", "checks on tip movements and rotations for transmission performance."],
+        ["Connections and anchors", "bolted/welded joints and steel-to-concrete anchorage details."],
+        ["Foundations", "reinforced-concrete works coordinated with the steel package."],
+        ["Fabrication and erection", "details suited to workshop production, transport and site assembly."],
+      ],
+    },
+    body: (
+      <>
+        <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
+          Nell&apos;ambito di diversi interventi nel settore delle telecomunicazioni, Studio Capoferri ha curato la
+          progettazione strutturale di <strong>tralicci reticolari</strong> e <strong>pali metallici</strong> destinati
+          al sostegno di antenne e apparecchiature di trasmissione, installati sia a terra sia sulla copertura di edifici
+          esistenti.
+        </p>
+        <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
+          Queste strutture, caratterizzate da un&apos;elevata snellezza, richiedono particolare attenzione alla
+          valutazione degli effetti dell&apos;azione del vento, considerando anche il contributo delle apparecchiature
+          installate alle diverse quote. Il controllo degli spostamenti e delle rotazioni in sommità è fondamentale per
+          il corretto funzionamento e l&apos;allineamento dei sistemi di trasmissione.
+        </p>
+        <ul className="mb-6 list-none space-y-3 text-[0.95rem] text-[#333] sm:text-[1.02rem]">
+          <li>
+            <strong>Vento e carichi da apparecchiature</strong>: analisi globale con antenne e dispositivi in quota.
+          </li>
+          <li>
+            <strong>Spostamenti in sommità</strong>: verifiche di spostamenti e rotazioni per le prestazioni di
+            trasmissione.
+          </li>
+          <li>
+            <strong>Collegamenti e ancoraggi</strong>: giunti bullonati/saldati e dettagli acciaio-calcestruzzo.
+          </li>
+          <li>
+            <strong>Fondazioni</strong>: opere in cemento armato coordinate al pacchetto metallico.
+          </li>
+          <li>
+            <strong>Officina e montaggio</strong>: dettagli pensati per produzione, trasporto e posa in cantiere.
+          </li>
+        </ul>
+        <p className="copy-rhythm text-[0.98rem] text-[#444] sm:text-[1.05rem]">
+          Nelle immagini: dalla carpenteria in officina alle fondazioni, fino al montaggio di tralicci e pali su
+          copertura e a terra.
+        </p>
+      </>
+    ),
+    gallery: [
+      {
+        src: "/assets/industriale/tralicci-pali-telecomunicazioni/montaggio-traliccio-reticolare-telecomunicazioni.webp",
+        alt: "Montaggio di traliccio reticolare in acciaio per telecomunicazioni con gru in cantiere",
+      },
+      {
+        src: "/assets/industriale/tralicci-pali-telecomunicazioni/montaggio-traliccio-copertura-edificio.webp",
+        alt: "Sollevamento e montaggio di un modulo di traliccio sulla copertura di un edificio esistente",
+      },
+      {
+        src: "/assets/industriale/tralicci-pali-telecomunicazioni/palo-metallico-sostegno-antenne.webp",
+        alt: "Palo metallico per sostegno antenne in fase di montaggio con gru",
+      },
+      {
+        src: "/assets/industriale/tralicci-pali-telecomunicazioni/traliccio-reticolare-completo-copertura.webp",
+        alt: "Traliccio reticolare completo con antenne installato su copertura",
+      },
+      {
+        src: "/assets/industriale/tralicci-pali-telecomunicazioni/cima-traliccio-apparecchiature-trasmissione.webp",
+        alt: "Cima di traliccio con apparecchiature di trasmissione e segnaletica aeronautica",
+      },
+      {
+        src: "/assets/industriale/tralicci-pali-telecomunicazioni/flangia-base-ancoraggio-palo.webp",
+        alt: "Flangia di base zincata con irrigidimenti e tirafondi per ancoraggio del palo",
+      },
+      {
+        src: "/assets/industriale/tralicci-pali-telecomunicazioni/fondazione-ca-ancoraggi-traliccio.webp",
+        alt: "Fondazione in cemento armato con gabbia di armatura e sistema di ancoraggio per traliccio",
+      },
+      {
+        src: "/assets/industriale/tralicci-pali-telecomunicazioni/sezione-traliccio-carpenteria-officina.webp",
+        alt: "Sezione di traliccio in carpenteria metallica zincata pronta per il montaggio",
+      },
+    ],
+  },
 } as Record<CaseStudyKey, ProjectCaseStudy>;
 

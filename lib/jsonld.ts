@@ -67,6 +67,10 @@ const caseLocations: Record<string, { name: string; addressRegion: string; addre
     addressRegion: "Lombardia",
     addressLocality: "Provaglio d'Iseo",
   },
+  "industriali/tralicci-pali-telecomunicazioni": {
+    name: "Lombardy, Italy",
+    addressRegion: "Lombardia",
+  },
   "ricettivi/superstudio-village": {
     name: "Milan Bovisa, Italy",
     addressRegion: "Lombardia",

@@ -31,6 +31,8 @@ export const itToEnPath: Record<string, string> = {
   "/progetti/industriali/ampliamento-complesso-zootecnico": "/projects/industrial/livestock-complex-extension",
   "/progetti/industriali/centro-direzionale-provaglio-diseo": "/projects/industrial/office-complex-provaglio-diseo",
   "/progetti/industriali/silos-metallici": "/projects/industrial/metal-silos",
+  "/progetti/industriali/tralicci-pali-telecomunicazioni":
+    "/projects/industrial/telecom-steel-towers-and-poles",
   "/progetti/ricettivi/superstudio-village": "/projects/public-spaces/superstudio-village",
   "/progetti/ricettivi/superstudio-maxi": "/projects/public-spaces/superstudio-maxi",
 };
@@ -57,6 +59,7 @@ export const enCaseByIt: Record<string, string> = {
   "ampliamento-complesso-zootecnico": "livestock-complex-extension",
   "centro-direzionale-provaglio-diseo": "office-complex-provaglio-diseo",
   "silos-metallici": "metal-silos",
+  "tralicci-pali-telecomunicazioni": "telecom-steel-towers-and-poles",
   "superstudio-village": "superstudio-village",
   "superstudio-maxi": "superstudio-maxi",
 };

@@ -124,4 +124,20 @@ export const galleryAltEnBySrc: Record<string, string> = {
     "Three outdoor metal silos, low-angle view, structural design for G.P. DI PIAZZON S.R.L.",
   "/assets/industriale/silos-metallici/silos-esterni-due-unita.webp":
     "Two outdoor metal silos on a concrete base, G.P. DI PIAZZON S.R.L.",
+  "/assets/industriale/tralicci-pali-telecomunicazioni/montaggio-traliccio-reticolare-telecomunicazioni.webp":
+    "Erection of a steel lattice telecom tower with crane on site",
+  "/assets/industriale/tralicci-pali-telecomunicazioni/montaggio-traliccio-copertura-edificio.webp":
+    "Lifting and assembling a lattice tower module on an existing building roof",
+  "/assets/industriale/tralicci-pali-telecomunicazioni/palo-metallico-sostegno-antenne.webp":
+    "Steel telecom pole for antenna support during crane erection",
+  "/assets/industriale/tralicci-pali-telecomunicazioni/traliccio-reticolare-completo-copertura.webp":
+    "Completed lattice tower with antennas installed on a rooftop",
+  "/assets/industriale/tralicci-pali-telecomunicazioni/cima-traliccio-apparecchiature-trasmissione.webp":
+    "Tower top with transmission equipment and aviation marking",
+  "/assets/industriale/tralicci-pali-telecomunicazioni/flangia-base-ancoraggio-palo.webp":
+    "Galvanised base flange with stiffeners and anchor bolts for a steel pole",
+  "/assets/industriale/tralicci-pali-telecomunicazioni/fondazione-ca-ancoraggi-traliccio.webp":
+    "Reinforced-concrete foundation with rebar cage and tower anchorage system",
+  "/assets/industriale/tralicci-pali-telecomunicazioni/sezione-traliccio-carpenteria-officina.webp":
+    "Galvanised lattice tower section ready for erection",
 };
