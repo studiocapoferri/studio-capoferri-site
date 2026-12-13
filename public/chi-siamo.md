@@ -7,7 +7,7 @@ English: https://www.studiocapoferri.eu/en/about/
 
 ## Profile
 
-Studio Capoferri SRL STP operates from Via Piave 35, 25030 Adro (BS), Franciacorta. Over 40 years of activity and 1000+ completed projects. Work spans residential steel, industrial halls, silos, vertical extensions and event venues, with strongest coverage in Lombardy (Brescia, Bergamo, Milan).
+Studio Capoferri SRL STP operates from Via Piave 35, 25030 Adro (BS), Franciacorta. Over 40 years of activity and 1000+ completed projects. Work spans residential steel, industrial halls, silos, telecom towers and poles, vertical extensions and event venues, with strongest coverage in Lombardy (Brescia, Bergamo, Milan).
 
 ## People
 

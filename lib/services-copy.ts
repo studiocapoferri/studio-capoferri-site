@@ -197,6 +197,10 @@ export const servicesCopy = {
         "Sì. Geometria, acciaio o alluminio, pressioni di riempimento e svuotamento, vento e sisma, su impianti e materiali diversi.",
       ],
       [
+        "Progettate tralicci e pali per telecomunicazioni?",
+        "Sì. Tralicci reticolari e pali metallici per antenne e apparecchiature di trasmissione, a terra o in copertura: vento, spostamenti in sommità, collegamenti, ancoraggi e fondazioni.",
+      ],
+      [
         "Fate direzione lavori?",
         "Sì. Direzione lavori strutturali e assistenza in cantiere su montaggi, varianti e verifiche su esistenti.",
       ],
@@ -402,11 +406,15 @@ export const servicesCopy = {
         "Yes. Geometry, steel or aluminium, filling and emptying pressures, wind and seismic actions, across different plants and materials.",
       ],
       [
+        "Do you design telecom towers and poles?",
+        "Yes. Lattice towers and steel poles for antennas and transmission equipment, ground-mounted or on roofs: wind, top displacements, connections, anchors and foundations.",
+      ],
+      [
         "Do you provide construction supervision?",
         "Yes. Structural site supervision and on-site assistance during erection, changes and checks on existing fabric.",
       ],
     ],
-    ctaTitle: "To start a brief",
+    ctaTitle: "To start a project",
     ctaDescription: "Scope, programme and constraints of the work.",
   },
 } as const;

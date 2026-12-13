@@ -35,15 +35,15 @@ export const homeChiSiamo: { title: string; blocks: homeChiSiamoBlock[] } = {
       text: (
         <>
           Lavoriamo con imprese generali, general contractor, architetti e studi tecnici soprattutto sul residenziale e
-          sull&apos;industriale: ville e case in acciaio, capannoni, silos, sopraelevazioni, carpenterie, interventi su
-          esistenti.
+          sull&apos;industriale: ville e case in acciaio, capannoni, silos, tralicci per telecomunicazioni, sopraelevazioni,
+          carpenterie, interventi su esistenti.
           Sede ad Adro; commesse in Lombardia (Brescia, Bergamo, Milano) e nelle regioni vicine. Progettazione antincendio
           quando serve.
         </>
       ),
       textMobile: (
         <>
-          Residenziale e industriale: ville in acciaio, capannoni, silos, sopraelevazioni, carpenterie. Lombardia e
+          Residenziale e industriale: ville in acciaio, capannoni, silos, tralicci, sopraelevazioni, carpenterie. Lombardia e
           Nord-Centro Italia. Antincendio quando serve.
         </>
       ),
@@ -60,7 +60,7 @@ export const homeServiceCards = [
   {
     title: "Progettazione strutturale",
     description:
-      "Strutture in acciaio, cemento armato e muratura. Analisi FEM, modellazione BIM, verifiche sismiche e progettazione antincendio.",
+      "Strutture in acciaio, cemento armato e muratura; anche tralicci e pali per telecomunicazioni. Analisi FEM, BIM, sismica e antincendio.",
     href: "/servizi/#progettazione-strutturale",
   },
   {
@@ -81,10 +81,10 @@ export const homeServiceCards = [
 ] as const;
 
 export const homeProgettiIntro =
-  "Capannoni, silos, ville in acciaio, sopraelevazioni, carpenterie. Una selezione per ambito: residenziale, industriale, eventi.";
+  "Capannoni, silos, tralicci per telecomunicazioni, ville in acciaio, sopraelevazioni, carpenterie. Una selezione per ambito: residenziale, industriale, eventi.";
 
 export const progettiIndexIntro =
-  "Case history dello studio: strutture in acciaio, anche in abbinamento a cemento armato e muratura, e incarichi su prodotti in acciaio come le lamiere da getto. Raggruppate per ambito: case e ville, industria, spazi per mostre e convegni.";
+  "Case history dello studio: strutture in acciaio, anche in abbinamento a cemento armato e muratura, tralicci e pali per telecomunicazioni, e incarichi su prodotti in acciaio come le lamiere da getto. Raggruppate per ambito: case e ville, industria, spazi per mostre e convegni.";
 
 export const certificationsIntro =
   "Tutte le attività sono svolte da professionisti in possesso delle abilitazioni richieste dalla normativa di settore.";
@@ -167,7 +167,8 @@ export const chiSiamoPage = {
     <>
       <strong>Studio Capoferri</strong> è uno studio di progettazione strutturale ad Adro (Brescia). Da oltre
       quarant&apos;anni lavoriamo con imprese generali, general contractor, architetti e studi tecnici su strutture in
-      acciaio, cemento armato e muratura: residenziale, industriale, silos, sopraelevazioni e interventi su esistenti.
+      acciaio, cemento armato e muratura: residenziale, industriale, silos, tralicci per telecomunicazioni, sopraelevazioni e
+      interventi su esistenti.
       Sede in Franciacorta; commesse soprattutto in Lombardia (Brescia, Bergamo, Milano) e nelle regioni vicine.
     </>,
     <>

@@ -195,7 +195,7 @@ export const chromeCopy = {
       noSubject: "(no subject)",
     },
     cta: {
-      defaultTitle: "To start a brief",
+      defaultTitle: "To start a project",
       defaultDescription: "Scope, programme and constraints of the work.",
       writeUs: "Write to us",
     },

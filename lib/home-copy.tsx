@@ -76,9 +76,9 @@ export const homeCopy = {
       {
         text: (
           <>
-            Mostly residential and industrial work: steel houses and villas, halls, silos, vertical extensions, steelwork
-            and interventions on existing buildings. Based in Adro; commissions across Lombardy (Brescia, Bergamo, Milan)
-            and neighbouring regions. Fire design when the project needs it.
+            Mostly residential and industrial work: steel houses and villas, halls, silos, telecom towers, vertical
+            extensions, steelwork and interventions on existing buildings. Based in Adro; commissions across Lombardy
+            (Brescia, Bergamo, Milan) and neighbouring regions. Fire design when the project needs it.
           </>
         ),
         image: "cantiere",
@@ -90,7 +90,7 @@ export const homeCopy = {
     serviceCards: [
       [
         "Structural design",
-        "Steel structures, reinforced concrete and masonry. FEM analysis, BIM modelling, seismic checks and fire design.",
+        "Steel, reinforced concrete and masonry; also telecom towers and poles. FEM, BIM, seismic and fire design.",
         "/servizi/#progettazione-strutturale",
       ],
       [
@@ -107,7 +107,8 @@ export const homeCopy = {
     ] as [string, string, string][],
     allServices: "All services",
     projectsTitle: "Projects",
-    projectsIntro: "Industrial halls, steel houses, vertical extensions and specialist steelwork, selected by sector.",
+    projectsIntro:
+      "Industrial halls, silos, telecom towers, steel houses, vertical extensions and specialist steelwork, selected by sector.",
     projectsCta: "All projects",
     certificationsTitle: "Professional qualifications",
     certificationsIntro:

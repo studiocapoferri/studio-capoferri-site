@@ -15,12 +15,13 @@
 ## What we do
 
 - Structural design (acciaio, cemento armato, muratura)
+- Telecom lattice towers and steel poles (wind, top displacements, foundations)
 - FEM analysis (Sismicad)
 - BIM / shop drawings (Tekla Structures)
 - Connection and detail checks (IDEA StatiCa)
 - Construction supervision (direzione lavori)
 - Site safety coordination (CSP/CSE)
-- Architecture and planning when the brief requires it
+- Architecture and planning when the project needs them
 
 ## Who we work with
 
