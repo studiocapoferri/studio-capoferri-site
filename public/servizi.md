@@ -7,7 +7,9 @@ English: https://www.studiocapoferri.eu/en/services/
 
 ## Structural design
 
-Steel, reinforced concrete and masonry. FEM analysis with Sismicad. Seismic and fire design to NTC 2018 and Eurocodes where required.
+Steel, reinforced concrete and masonry. FEM analysis with Sismicad. Seismic and fire design to NTC 2018 and Eurocodes where required. Also lattice towers and steel poles for telecommunications (wind, top displacements, foundations).
+
+Case study: [Tralicci e pali telecomunicazioni](https://www.studiocapoferri.eu/progetti/industriali/tralicci-pali-telecomunicazioni/) · [EN](https://www.studiocapoferri.eu/en/projects/industrial/telecom-steel-towers-and-poles/)
 
 ## Connection and detail checks
 
@@ -27,7 +29,7 @@ CSP/CSE coordination, safety plans and risk/interference management for works in
 
 ## Planning and architecture
 
-Architectural design, implementation plans and related Italian permitting when the brief is integrated.
+Architectural design, implementation plans and related Italian permitting when the project needs them.
 
 ## Technical services
 

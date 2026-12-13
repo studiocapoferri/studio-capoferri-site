@@ -10,7 +10,7 @@ export const servicesCopy = {
         id: "progettazione-strutturale",
         heading: "Progettazione strutturale",
         paragraphs: [
-          "Progettiamo edifici e carpenterie per imprese generali e committenze civili e industriali: ville, capannoni, silos metallici, sopraelevazioni, ampliamenti, interventi su esistenti. Riferimento normativo: NTC ed Eurocodici. Dove serve, consegniamo anche i disegni costruttivi d'officina per la fabbricazione e il montaggio.",
+          "Progettiamo edifici e carpenterie per imprese generali e committenze civili e industriali: ville, capannoni, silos metallici, tralicci e pali per telecomunicazioni, sopraelevazioni, ampliamenti, interventi su esistenti. Riferimento normativo: NTC ed Eurocodici. Dove serve, consegniamo anche i disegni costruttivi d'officina per la fabbricazione e il montaggio.",
         ],
         items: [
           [
@@ -20,6 +20,10 @@ export const servicesCopy = {
           [
             "Strutture civili e industriali",
             "Edifici residenziali, commerciali, industriali e infrastrutture. Anche silos metallici per stoccaggio industriale (granuli, farine e altri materiali): geometria, carichi, sostegni e sequenza di montaggio.",
+          ],
+          [
+            "Tralicci e pali per telecomunicazioni",
+            "Progettazione strutturale di tralicci reticolari e pali metallici per antenne e apparecchiature di trasmissione (a terra o in copertura): vento, spostamenti in sommità, collegamenti, ancoraggi e fondazioni.",
           ],
           [
             "Modellazione FEM (Sismicad)",
@@ -55,6 +59,11 @@ export const servicesCopy = {
           ],
         ],
         related: [
+          {
+            href: "/progetti/industriali/tralicci-pali-telecomunicazioni",
+            label: "Tralicci e pali telecomunicazioni",
+            hint: "Case study: vento, fondazioni e montaggio",
+          },
           {
             href: "/progetti/industriali/silos-metallici",
             label: "Silos metallici",
@@ -206,7 +215,7 @@ export const servicesCopy = {
         id: "progettazione-strutturale",
         heading: "Structural design",
         paragraphs: [
-          "We design buildings and steelwork for civil and industrial commissions: houses, halls, metal silos, vertical extensions, additions, work on existing fabric. Design is to NTC and Eurocodes. Where required, we also deliver fabrication shop drawings for workshop and erection.",
+          "We design buildings and steelwork for civil and industrial commissions: houses, halls, metal silos, telecom towers and poles, vertical extensions, additions, work on existing fabric. Design is to NTC and Eurocodes. Where required, we also deliver fabrication shop drawings for workshop and erection.",
         ],
         items: [
           [
@@ -216,6 +225,10 @@ export const servicesCopy = {
           [
             "Civil and industrial structures",
             "Houses, commercial and industrial buildings, infrastructure. Including metal silos for industrial storage (granules, flour and other materials): geometry, loads, supports and erection sequence.",
+          ],
+          [
+            "Telecom steel towers and poles",
+            "Structural design of lattice towers and steel poles for antennas and transmission equipment (ground-mounted or on roofs): wind, top displacements, connections, anchors and foundations.",
           ],
           [
             "FEM modelling (Sismicad)",
@@ -251,6 +264,11 @@ export const servicesCopy = {
           ],
         ],
         related: [
+          {
+            href: "/progetti/industriali/tralicci-pali-telecomunicazioni",
+            label: "Telecom towers and poles",
+            hint: "Case study: wind, foundations and erection",
+          },
           {
             href: "/progetti/industriali/silos-metallici",
             label: "Metal silos",

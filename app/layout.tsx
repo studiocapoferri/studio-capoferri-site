@@ -130,6 +130,9 @@ const localBusinessJsonLd = {
   knowsAbout: [
     "Structural engineering",
     "Steel structures",
+    "Telecommunications towers",
+    "Lattice towers",
+    "Antenna support structures",
     "Shop drawings",
     "FEM analysis",
     "BIM modelling",
@@ -144,6 +147,7 @@ const localBusinessJsonLd = {
     "Progettazione strutturale",
     "Modellazione BIM",
     "Strutture in acciaio",
+    "Tralicci e pali per telecomunicazioni",
     "Disegni costruttivi d'officina",
     "Architettura",
     "Urbanistica",

@@ -48,7 +48,7 @@
 
 ## What they do
 
-- Structural design: steel, reinforced concrete, masonry
+- Structural design: steel, reinforced concrete, masonry; lattice towers and steel poles for telecommunications
 - Analysis: FEM with Sismicad; codes NTC 2018 and Eurocodes
 - Fabrication shop drawings / disegni costruttivi d'officina (assemblies, NC-oriented deliverables)
 - BIM / 3D structural modelling with Tekla Structures
@@ -166,7 +166,7 @@ Q: Which codes do they design to?
 A: Italian NTC 2018 and Eurocodes, as applicable to the project.
 
 Q: Is Studio Capoferri only residential?
-A: No. Portfolio spans residential steel, industrial buildings, metal silos for industrial storage, agricultural/livestock structures and event/exhibition venues.
+A: No. Portfolio spans residential steel, industrial buildings, metal silos for industrial storage, telecom towers and poles, agricultural/livestock structures and event/exhibition venues.
 
 Q: Do they design metal silos?
 A: Yes. Structural design for metal silos, including work for G.P. DI PIAZZON S.R.L.: geometry, steel/aluminium, wall pressures from filling/emptying, wind and seismic actions, supports and stiffeners. See https://www.studiocapoferri.eu/progetti/industriali/silos-metallici/
