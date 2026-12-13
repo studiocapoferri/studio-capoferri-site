@@ -22,10 +22,6 @@ export const servicesCopy = {
             "Edifici residenziali, commerciali, industriali e infrastrutture. Anche silos metallici per stoccaggio industriale (granuli, farine e altri materiali): geometria, carichi, sostegni e sequenza di montaggio.",
           ],
           [
-            "Tralicci e pali per telecomunicazioni",
-            "Progettazione strutturale di tralicci reticolari e pali metallici per antenne e apparecchiature di trasmissione (a terra o in copertura): vento, spostamenti in sommità, collegamenti, ancoraggi e fondazioni.",
-          ],
-          [
             "Modellazione FEM (Sismicad)",
             "Analisi agli elementi finiti con Sismicad: valutazioni statiche e dinamiche secondo NTC ed Eurocodici, anche su componenti di dettaglio.",
           ],
@@ -52,6 +48,10 @@ export const servicesCopy = {
           [
             "Collaudi strutturali",
             "Verifica di conformità statica per opere nuove o esistenti.",
+          ],
+          [
+            "Tralicci e pali per telecomunicazioni",
+            "Progettazione strutturale di tralicci reticolari e pali metallici per antenne e apparecchiature di trasmissione (a terra o in copertura): vento, spostamenti in sommità, collegamenti, ancoraggi e fondazioni.",
           ],
           [
             "Certificazioni in ambienti di lavoro",
@@ -231,10 +231,6 @@ export const servicesCopy = {
             "Houses, commercial and industrial buildings, infrastructure. Including metal silos for industrial storage (granules, flour and other materials): geometry, loads, supports and erection sequence.",
           ],
           [
-            "Telecom steel towers and poles",
-            "Structural design of lattice towers and steel poles for antennas and transmission equipment (ground-mounted or on roofs): wind, top displacements, connections, anchors and foundations.",
-          ],
-          [
             "FEM modelling (Sismicad)",
             "Finite-element analysis with Sismicad: static and dynamic assessment to NTC and Eurocodes, including detail components.",
           ],
@@ -261,6 +257,10 @@ export const servicesCopy = {
           [
             "Structural testing",
             "Verification of structural compliance for new and existing works.",
+          ],
+          [
+            "Telecom steel towers and poles",
+            "Structural design of lattice towers and steel poles for antennas and transmission equipment (ground-mounted or on roofs): wind, top displacements, connections, anchors and foundations.",
           ],
           [
             "Workplace certification",
