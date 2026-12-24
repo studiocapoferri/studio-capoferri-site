@@ -54,6 +54,13 @@ const pages = [
     "0.6",
   ],
   [
+    "/progetti/residenziali/casa-acciaio-brianza/",
+    "/en/projects/residential/steel-house-brianza/",
+    "monthly",
+    "0.6",
+    "0.6",
+  ],
+  [
     "/progetti/industriali/tralicci-pali-telecomunicazioni/",
     "/en/projects/industrial/telecom-steel-towers-and-poles/",
     "monthly",

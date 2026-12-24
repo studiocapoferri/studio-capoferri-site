@@ -37,6 +37,11 @@ const caseLocations: Record<string, { name: string; addressRegion: string; addre
     addressRegion: "Emilia-Romagna",
     addressLocality: "Salsomaggiore Terme (PR)",
   },
+  "residenziali/casa-acciaio-brianza": {
+    name: "Brianza, Italy",
+    addressRegion: "Lombardia",
+    addressLocality: "Brianza",
+  },
   "industriali/centro-raccolta-rifiuti-chiuduno": {
     name: "Chiuduno (BG), Italy",
     addressRegion: "Lombardia",

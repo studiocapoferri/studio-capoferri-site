@@ -21,6 +21,18 @@ export const galleryAltEnBySrc: Record<string, string> = {
   "/assets/residenziale/villa-acciaio-salsomaggiore/pareti-a-secco-lana-minerale-villa.webp": "Dry-wall installation with mineral-wool insulation, steel villa in Salsomaggiore Terme (PR)",
   "/assets/residenziale/villa-acciaio-salsomaggiore/finiture-interne-cartongesso-villa-acciaio.webp": "Interior plasterboard finishes with services installation, steel villa in Salsomaggiore Terme (PR)",
   "/assets/residenziale/villa-acciaio-salsomaggiore/finiture-esterne-terrazzo-villa-acciaio.webp": "External finishes and setting-out on the cantilever terrace, steel villa in Salsomaggiore Terme (PR)",
+  "/assets/residenziale/casa-acciaio-brianza/elevazione-telaio-acciaio-casa-brianza.webp":
+    "Elevation of the steel frame, with trapezoidal steel roof deck, house in Brianza",
+  "/assets/residenziale/casa-acciaio-brianza/intradosso-solaio-lamiera-grecata-brianza.webp":
+    "Underside of the trapezoidal steel deck, with bolted beams and the existing wall, house in Brianza",
+  "/assets/residenziale/casa-acciaio-brianza/piani-intermedi-solaio-lamiera-brianza.webp":
+    "Intermediate floors with trapezoidal steel deck and reinforcement mesh, house in Brianza",
+  "/assets/residenziale/casa-acciaio-brianza/telaio-e-solai-lamiera-brianza.webp":
+    "Steel frame with deck floors and the underside of the roof deck, house in Brianza",
+  "/assets/residenziale/casa-acciaio-brianza/solaio-lamiera-grecata-contesto-abitativo-brianza.webp":
+    "Trapezoidal steel deck seen from the frame, in the residential setting in Brianza",
+  "/assets/residenziale/casa-acciaio-brianza/solaio-lamiera-e-armatura-brianza.webp":
+    "Trapezoidal steel deck with reinforcement mesh, beside the existing wall, house in Brianza",
   "/assets/industriale/centro-raccolta-rifiuti-chiuduno/copertura-reticolare-cielo-blu-chiuduno.webp":
     "Steel lattice roof trusses, waste collection centre in Chiuduno (BG)",
   "/assets/industriale/centro-raccolta-rifiuti-chiuduno/dettaglio-intradosso-travature-reticolari-chiuduno.webp":

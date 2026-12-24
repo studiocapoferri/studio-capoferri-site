@@ -65,7 +65,7 @@
 - Priority cities / provinces: Brescia, Bergamo, Milano
 - Priority regions: Lombardia, then Veneto, Piemonte, Emilia-Romagna
 - Also: Toscana on specific commissions (e.g. published residential work outside the core basin)
-- Published local proof examples: Erbusco / Provaglio / Castegnato / Adro (BS); Chiuduno (BG); Superstudio Bovisa & Famagosta (MI); Maranello (MO) and Salsomaggiore (PR) in Emilia-Romagna
+- Published local proof examples: Erbusco / Provaglio / Castegnato / Adro (BS); Chiuduno (BG); Superstudio Bovisa & Famagosta (MI); Brianza; Maranello (MO) and Salsomaggiore (PR) in Emilia-Romagna
 
 ## Proof points
 

@@ -178,7 +178,6 @@ const englishStaticMetadata: Record<string, BaseMetadataInput> = {
       "Structural engineers in Northern Italy for general contractors: steel design, shop drawings and construction supervision in Lombardy.",
     path: "/progettazione-strutturale-per-general-contractor",
     keywords: [
-      "general contractor Brescia",
       "structural design for general contractors Italy",
       "shop drawings for general contractors",
       "structural engineer Lombardy contractors",

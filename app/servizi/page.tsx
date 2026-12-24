@@ -9,7 +9,6 @@ export const metadata: Metadata = buildPageMetadata({
   path: "/servizi",
   keywords: [
     "progettazione strutturale imprese generali",
-    "general contractor Brescia",
     "disegni d'officina Lombardia",
     "direzione lavori strutturale Brescia",
   ],

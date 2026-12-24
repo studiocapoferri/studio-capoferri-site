@@ -178,5 +178,86 @@ export const residenzialiCaseStudies = {
       },
     ],
   },
+  "residenziali/casa-acciaio-brianza": {
+    metaTitle: "Casa in acciaio - Brianza",
+    metaDescription:
+      "Casa in acciaio in Brianza: telaio portante, solai in lamiera grecata e armatura, nodi bullonati. Progettazione strutturale Studio Capoferri.",
+    heading: "Casa in acciaio - Brianza",
+    en: {
+      heading: "Steel house - Brianza",
+      metaDescription:
+        "Steel house in Brianza: load-bearing frame, steel-deck floors with reinforcement, bolted joints. Structural design by Studio Capoferri.",
+      body: [
+        "Steel house in Brianza. Studio Capoferri carried out the structural design of the steelwork for a residential job: load-bearing frame, floors in trapezoidal steel deck with reinforcement, bolted nodes and connection details.",
+        "The site is in an inhabited setting, beside an existing building. Erection accuracy, continuity with what is already there, and a clear construction package for the shop and the site matter here. The frame sets the floors and the order of assembly; the joint details follow the erection.",
+        "On site the photographs show the frame elevation, the intermediate floors, the steel deck with reinforcement mesh, and the bolted joints between beams and columns. Connectors are visible on the beams under the deck.",
+      ],
+      bullets: [
+        ["Load-bearing frame", "steel columns and beams, with the floors set by the erection."],
+        ["Floors", "trapezoidal steel deck and reinforcement, on the intermediate levels and the roof."],
+        ["Joints", "bolted connections and joint details on site."],
+        ["Inhabited setting", "erection beside the existing building, with a clear sequence for shop and site."],
+      ],
+    },
+    body: (
+      <>
+        <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
+          Casa in acciaio in <strong>Brianza</strong>. Studio Capoferri ha curato la progettazione strutturale della
+          carpenteria metallica di un intervento residenziale: telaio portante, solai con lamiera grecata e armatura, nodi
+          bullonati e dettaglio delle connessioni.
+        </p>
+        <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
+          Il cantiere è in un contesto abitato, accanto a un edificio esistente. Contano la precisione di montaggio, la
+          continuità con l&apos;esistente e un pacchetto costruttivo chiaro per officina e cantiere. Il telaio fissa i
+          piani e l&apos;ordine di posa; i dettagli dei nodi seguono il montaggio.
+        </p>
+        <p className="copy-rhythm mb-6 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
+          In opera si leggono l&apos;elevazione del telaio, i piani intermedi, il solaio in lamiera grecata con rete di
+          armatura e i giunti bullonati tra travi e pilastri. Sotto la lamiera si vedono i connettori sulle travi.
+        </p>
+        <ul className="list-none space-y-3 text-[0.95rem] text-[#333] sm:text-[1.02rem]">
+          <li>
+            <strong>Telaio portante</strong>: pilastri e travi in acciaio, con i piani definiti dal montaggio.
+          </li>
+          <li>
+            <strong>Solai</strong>: lamiera grecata e armatura, sui piani intermedi e in copertura.
+          </li>
+          <li>
+            <strong>Nodi</strong>: connessioni bullonate e dettaglio dei giunti in opera.
+          </li>
+          <li>
+            <strong>Contesto abitato</strong>: montaggio accanto all&apos;edificio esistente, con sequenza chiara per
+            officina e cantiere.
+          </li>
+        </ul>
+      </>
+    ),
+    gallery: [
+      {
+        src: "/assets/residenziale/casa-acciaio-brianza/elevazione-telaio-acciaio-casa-brianza.webp",
+        alt: "Elevazione del telaio in acciaio, con copertura in lamiera grecata, casa in Brianza",
+      },
+      {
+        src: "/assets/residenziale/casa-acciaio-brianza/intradosso-solaio-lamiera-grecata-brianza.webp",
+        alt: "Intradosso del solaio in lamiera grecata, con travi bullonate e muro esistente, casa in Brianza",
+      },
+      {
+        src: "/assets/residenziale/casa-acciaio-brianza/piani-intermedi-solaio-lamiera-brianza.webp",
+        alt: "Piani intermedi con solaio in lamiera grecata e rete di armatura, casa in Brianza",
+      },
+      {
+        src: "/assets/residenziale/casa-acciaio-brianza/telaio-e-solai-lamiera-brianza.webp",
+        alt: "Telaio in acciaio con solai in lamiera e intradosso della copertura, casa in Brianza",
+      },
+      {
+        src: "/assets/residenziale/casa-acciaio-brianza/solaio-lamiera-grecata-contesto-abitativo-brianza.webp",
+        alt: "Solaio in lamiera grecata visto dal telaio, nel contesto abitativo in Brianza",
+      },
+      {
+        src: "/assets/residenziale/casa-acciaio-brianza/solaio-lamiera-e-armatura-brianza.webp",
+        alt: "Solaio in lamiera grecata con rete di armatura, accanto al muro esistente, casa in Brianza",
+      },
+    ],
+  },
 } as Record<CaseStudyKey, ProjectCaseStudy>;
 

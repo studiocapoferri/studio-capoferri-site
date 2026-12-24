@@ -80,6 +80,11 @@ export const servicesCopy = {
             hint: "Fondazioni su pali e struttura mista",
           },
           {
+            href: "/progetti/residenziali/casa-acciaio-brianza",
+            label: "Casa in acciaio in Brianza",
+            hint: "Telaio, solai in lamiera e nodi bullonati",
+          },
+          {
             href: "/progetti/industriali/capannone-erbusco",
             label: "Capannone a Erbusco",
             hint: "Struttura calcolata per due carroponti",
@@ -306,6 +311,11 @@ export const servicesCopy = {
             href: "/progetti/residenziali/villa-acciaio-salsomaggiore",
             label: "Steel villa in Salsomaggiore",
             hint: "Piled foundations and a mixed frame",
+          },
+          {
+            href: "/progetti/residenziali/casa-acciaio-brianza",
+            label: "Steel house in Brianza",
+            hint: "Frame, steel-deck floors and bolted joints",
           },
           {
             href: "/progetti/industriali/capannone-erbusco",

@@ -43,6 +43,14 @@ export const projectCategories: Record<
         alt: "Montaggio del telaio in carpenteria metallica, villa in acciaio a Salsomaggiore Terme (PR)",
         href: "/progetti/residenziali/villa-acciaio-salsomaggiore",
       },
+      {
+        slug: "casa-acciaio-brianza",
+        title: "Casa in acciaio - Brianza",
+        caption: "Casa in acciaio - Brianza",
+        cover: "/assets/residenziale/casa-acciaio-brianza/elevazione-telaio-acciaio-casa-brianza.webp",
+        alt: "Elevazione del telaio in acciaio, con copertura in lamiera grecata, casa in Brianza",
+        href: "/progetti/residenziali/casa-acciaio-brianza",
+      },
     ],
   },
   industriali: {
