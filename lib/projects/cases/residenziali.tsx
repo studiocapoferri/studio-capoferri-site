@@ -2,17 +2,18 @@ import type { CaseStudyKey, ProjectCaseStudy } from "../types";
 
 export const residenzialiCaseStudies = {
   "residenziali/villa-acciaio-pollenza": {
-    metaTitle: "Residenza privata - Pollenza (MC)",
+    metaTitle: "Villa in acciaio - Pollenza (MC)",
     metaDescription:
-      "Residenza privata in acciaio a Pollenza (MC): progettazione strutturale e architettonica integrata. Studio Capoferri.",
-    heading: "Residenza privata - Pollenza (MC)",
+      "Villa in acciaio a Pollenza (MC): telaio metallico, grandi luci, dettagli d'officina e montaggio in cantiere.",
+    heading: "Villa in acciaio - Pollenza (MC)",
     en: {
-      heading: "Private residence - Pollenza (MC)",
+      heading: "Steel villa - Pollenza (MC)",
       metaDescription:
-        "Steel house in Pollenza (MC): steel frame, long spans, shop drawings and erection. Studio Capoferri.",
+        "Steel villa in Pollenza (MC): steel frame, long spans, shop details and erection on site.",
       body: [
-        "Steel house in Pollenza (MC). Steel frame, long spans, erection on site. Structure and architecture set together, on the plot.",
-        "The frame sets the volumes and the construction sequence; shop details follow the erection order.",
+        "Steel villa in Pollenza (MC). The studio designed the steel frame, the long spans and the erection on site, with structure and architecture set together on the plot.",
+        "The constraint was the sequence: the frame fixes the volumes and the construction time, and shop details follow the erection order.",
+        "The commission covered the integrated structural and architectural design and the details for erecting the steelwork.",
       ],
       bullets: [
         ["Steel structure", "frame, spans, erection time."],
@@ -22,11 +23,16 @@ export const residenzialiCaseStudies = {
     body: (
       <>
         <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
-          Residenza in acciaio a Pollenza (MC). Telaio metallico, grandi luci, montaggio in cantiere. Struttura e
-          architettura sviluppate insieme, sul lotto.
+          Villa in acciaio a Pollenza (MC). Lo studio ha progettato il telaio metallico, le grandi luci e il montaggio in
+          cantiere, con struttura e architettura definite insieme sul lotto.
+        </p>
+        <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
+          Il vincolo era la sequenza: il telaio fissa i volumi e i tempi di costruzione, e i dettagli d&apos;officina
+          seguono l&apos;ordine di montaggio.
         </p>
         <p className="copy-rhythm mb-6 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
-          Il telaio definisce i volumi e i tempi di costruzione; i dettagli di officina seguono la sequenza di montaggio.
+          L&apos;incarico ha coperto la progettazione strutturale e architettonica integrata e i dettagli per la posa
+          della carpenteria.
         </p>
         <ul className="list-none space-y-3 text-[0.95rem] text-[#333] sm:text-[1.02rem]">
           <li>
@@ -41,7 +47,7 @@ export const residenzialiCaseStudies = {
     gallery: [
       {
         src: "/assets/residenziale/architettura-bergamo.webp",
-        alt: "Volumi architettonici della residenza privata in acciaio a Pollenza (MC)",
+        alt: "Telaio in acciaio in fase di montaggio, con pilastri, travi e piattaforma aerea, villa a Pollenza (MC)",
       },
       {
         src: "/assets/residenziale/ingegneria-civile-brescia.webp",
@@ -49,15 +55,15 @@ export const residenzialiCaseStudies = {
       },
       {
         src: "/assets/residenziale/ingegneria-urbanistica.webp",
-        alt: "Progettazione integrata della villa in acciaio con inserimento paesaggistico a Pollenza (MC)",
+        alt: "Telaio in acciaio con travi di copertura e scala, villa a Pollenza (MC)",
       },
       {
         src: "/assets/residenziale/progettazione-strutture-acciaio.webp",
-        alt: "Interni con telaio in acciaio e grandi luci della residenza privata a Pollenza (MC)",
+        alt: "Vista del telaio in acciaio dalla platea, con capriate di copertura e scala, villa a Pollenza (MC)",
       },
       {
         src: "/assets/residenziale/progettazione-strutture-acciaio-franciacorta.webp",
-        alt: "Dettaglio costruttivo della struttura portante in acciaio, residenza a Pollenza (MC)",
+        alt: "Struttura portante in acciaio su platea, con scala e travi di copertura, villa a Pollenza (MC)",
       },
       {
         src: "/assets/residenziale/strutture-acciaio-bergamo.webp",
@@ -65,11 +71,11 @@ export const residenzialiCaseStudies = {
       },
       {
         src: "/assets/residenziale/studio-ingegneria-architettura-adro.webp",
-        alt: "Cantiere della residenza privata in acciaio durante le fasi di costruzione a Pollenza (MC)",
+        alt: "Telaio in acciaio su platea in calcestruzzo, con operai e piattaforma aerea, villa a Pollenza (MC)",
       },
       {
         src: "/assets/residenziale/villa-acciaio-lusso.webp",
-        alt: "Panoramica della struttura in acciaio integrata nel paesaggio di Pollenza (MC)",
+        alt: "Orditura del solaio e scala in acciaio, con il paesaggio sullo sfondo, villa a Pollenza (MC)",
       },
     ],
   },

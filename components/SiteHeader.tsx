@@ -107,9 +107,7 @@ export function SiteHeader() {
               <Image
                 src="/assets/logo-studio-ingegneria.webp"
                 alt={
-                  locale === "en"
-                    ? "Studio Capoferri - structural engineering and design"
-                    : "Studio Capoferri - ingegneria e progettazione strutturale"
+                  locale === "en" ? "Studio Capoferri" : "Studio Capoferri"
                 }
                 width={220}
                 height={70}

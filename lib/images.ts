@@ -6,15 +6,13 @@ export const heroFirstImageSrc = "/assets/hero-struttura-new.webp";
 export const homeChiSiamoImages = {
   struttura: {
     src: "/assets/home-chi-siamo-struttura-acciaio-chiuduno.webp",
-    alt: "Intradosso delle travature reticolari in acciaio a Chiuduno (BG), progettazione strutturale Studio Capoferri",
-    altEn:
-      "Underside of steel lattice trusses in Chiuduno (BG), structural steel design by Studio Capoferri",
+    alt: "Intradosso delle travature reticolari in acciaio a Chiuduno (BG)",
+    altEn: "Underside of steel lattice trusses in Chiuduno (BG)",
   },
   cantiere: {
     src: "/assets/industriale/centro-raccolta-rifiuti-chiuduno/vista-interna-travature-ombre-chiuduno.webp",
-    alt: "Vista interna con travature reticolari in acciaio e ombre a Chiuduno (BG), progettazione strutturale Studio Capoferri",
-    altEn:
-      "Interior view of steel lattice trusses and shadows in Chiuduno (BG), structural steel design by Studio Capoferri",
+    alt: "Vista interna con travature reticolari in acciaio e ombre a Chiuduno (BG)",
+    altEn: "Interior view of steel lattice trusses and shadows in Chiuduno (BG)",
   },
 } as const;
 
@@ -24,20 +22,20 @@ export const projectPreview = [
     title: "Strutture per il residenziale",
     caption: "Ville e case in acciaio",
     image: "/assets/progetti-ambito-residenziale.webp",
-    alt: "Progetto residenziale con struttura in acciaio - Studio Capoferri, ingegneria strutturale in Lombardia",
+    alt: "Render di una casa a due piani con ampie vetrate, parete in pietra e pergola in legno",
   },
   {
     href: "/progetti/industriali",
     title: "Progetti per l'industria",
     caption: "Capannoni, carichi da carroponte, disegni d'officina",
     image: "/assets/progetto2.webp",
-    alt: "Capannone industriale con struttura portante in acciaio, progetti industriali Studio Capoferri, provincia di Brescia",
+    alt: "Capannone industriale in acciaio in fase di montaggio, con pilastri e travi di copertura",
   },
   {
     href: "/progetti/ricettivi",
     title: "Strutture per eventi",
     caption: "Mostre, seminari, convegni",
     image: "/assets/progetto-ricettivo.webp",
-    alt: "Spazio per eventi Superstudio a Milano, progettazione strutturale per mostre e seminari, Studio Capoferri",
+    alt: "Sala conferenze Superstudio con capriate in acciaio a vista",
   },
 ] as const;

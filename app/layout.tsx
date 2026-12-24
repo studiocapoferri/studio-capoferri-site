@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: `Studio Capoferri – ${site.tagline}`,
     description: siteDescription,
-    images: [{ url: defaultOgImage, width: 1200, height: 630, alt: "Progettazione strutture in acciaio - Studio Capoferri" }],
+    images: [{ url: defaultOgImage, width: 1200, height: 630, alt: "Sala interna con pilastri bianchi e copertura reticolare a vista, Superstudio Village Milano" }],
   },
   twitter: {
     card: "summary_large_image",

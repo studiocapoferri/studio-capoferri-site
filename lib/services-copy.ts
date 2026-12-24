@@ -70,6 +70,21 @@ export const servicesCopy = {
             hint: "Progettazione strutturale per G.P. DI PIAZZON S.R.L.",
           },
           {
+            href: "/progetti/industriali/centro-raccolta-rifiuti-chiuduno",
+            label: "Centro raccolta rifiuti a Chiuduno",
+            hint: "Fondazioni, cemento armato e strutture in acciaio",
+          },
+          {
+            href: "/progetti/residenziali/villa-acciaio-salsomaggiore",
+            label: "Villa in acciaio a Salsomaggiore",
+            hint: "Fondazioni su pali e struttura mista",
+          },
+          {
+            href: "/progetti/industriali/capannone-erbusco",
+            label: "Capannone a Erbusco",
+            hint: "Struttura calcolata per due carroponti",
+          },
+          {
             href: "/progettazione-strutturale-per-carpenterie",
             label: "Per carpenterie",
             hint: "Disegni d'officina e officine EN 1090",
@@ -281,6 +296,21 @@ export const servicesCopy = {
             href: "/progetti/industriali/silos-metallici",
             label: "Metal silos",
             hint: "Structural design for G.P. DI PIAZZON S.R.L.",
+          },
+          {
+            href: "/progetti/industriali/centro-raccolta-rifiuti-chiuduno",
+            label: "Waste collection centre in Chiuduno",
+            hint: "Foundations, reinforced concrete and steel",
+          },
+          {
+            href: "/progetti/residenziali/villa-acciaio-salsomaggiore",
+            label: "Steel villa in Salsomaggiore",
+            hint: "Piled foundations and a mixed frame",
+          },
+          {
+            href: "/progetti/industriali/capannone-erbusco",
+            label: "Industrial building in Erbusco",
+            hint: "Structure calculated for two overhead cranes",
           },
           {
             href: "/progettazione-strutturale-per-carpenterie",

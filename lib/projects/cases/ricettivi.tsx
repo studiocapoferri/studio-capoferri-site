@@ -20,7 +20,7 @@ export const ricettiviCaseStudies = {
     externalBrand: {
       href: "https://www.superstudioevents.com/it/",
       imageSrc: "/assets/superstudio_logo.svg",
-      imageAlt: "Logo Superstudio Events, cliente Studio Capoferri",
+      imageAlt: "Logo Superstudio Events",
     },
     body: (
       <p className="copy-rhythm text-[0.98rem] text-[#444] sm:text-[1.05rem]">
@@ -46,7 +46,7 @@ export const ricettiviCaseStudies = {
       },
       {
         src: "/assets/superstudio-village-struttura-acciaio.webp",
-        alt: "Dettaglio della struttura in acciaio pre-fabbricata, Superstudio Village Milano",
+        alt: "Sala vuota con pilastri bianchi e copertura reticolare, Superstudio Village Milano",
       },
       {
         src: "/assets/superstudio-village-vista-della-struttura.webp",
@@ -54,7 +54,7 @@ export const ricettiviCaseStudies = {
       },
       {
         src: "/assets/superstudio-village-pavimentazione-interni.webp",
-        alt: "Pavimentazione e finitura degli spazi interni, Superstudio Village Milano",
+        alt: "Sala vuota con pavimento scuro, pilastri bianchi e copertura reticolare, Superstudio Village Milano",
       },
       {
         src: "/assets/superstudio-village-ricerca-innovazione.webp",
@@ -62,11 +62,11 @@ export const ricettiviCaseStudies = {
       },
       {
         src: "/assets/superstudio-village-innovazione-tecnologica.webp",
-        alt: "Sala proiezioni con struttura portante, Superstudio Village Milano",
+        alt: "Sala con poltrone e schermo Superstudio, Superstudio Village Milano",
       },
       {
         src: "/assets/superstudio-village-acciaio-pre-fabbricato.webp",
-        alt: "Montaggio della struttura interna in acciaio, Superstudio Village Milano",
+        alt: "Sala interna con pilastri bianchi e copertura reticolare a vista, Superstudio Village Milano",
       },
       {
         src: "/assets/superstudio-village-eventi.webp",
@@ -98,7 +98,7 @@ export const ricettiviCaseStudies = {
     externalBrand: {
       href: "https://www.superstudioevents.com/it/venues/superstudio-maxi/",
       imageSrc: "/assets/superstudio_logo.svg",
-      imageAlt: "Logo Superstudio Events, cliente Studio Capoferri",
+      imageAlt: "Logo Superstudio Events",
     },
     body: (
       <p className="copy-rhythm text-[0.98rem] text-[#444] sm:text-[1.05rem]">
@@ -111,39 +111,39 @@ export const ricettiviCaseStudies = {
     gallery: [
       {
         src: "/assets/superstudio-maxi/antincendio-adro.webp",
-        alt: "Saletta interna del complesso Superstudio Maxi a Milano Famagosta",
+        alt: "Sala riunioni con sedie bianche e schermo, Superstudio Maxi a Milano Famagosta",
       },
       {
         src: "/assets/superstudio-maxi/strutture-acciaio-lombardia.webp",
-        alt: "Vista esterna del recupero del capannone industriale, Superstudio Maxi Famagosta",
+        alt: "Facciata esterna con ingresso aperto, Superstudio Maxi Famagosta",
       },
       {
         src: "/assets/superstudio-maxi/ingegneria-urbanistica-franciacorta.webp",
-        alt: "Area interna con strutture consolidate, Superstudio Maxi Milano",
+        alt: "Copertura con lucernari e travatura reticolare bianca, Superstudio Maxi Milano",
       },
       {
         src: "/assets/superstudio-maxi/progettazione-industriale-ricettivo.webp",
-        alt: "Pavimentazione degli spazi espositivi, Superstudio Maxi Famagosta",
+        alt: "Edificio bianco con ingresso, piazzale e albero in fiore, Superstudio Maxi Famagosta",
       },
       {
         src: "/assets/superstudio-maxi/sicurezza-cantieri-franciacorta.webp",
-        alt: "Render esterno del complesso Superstudio Maxi a Milano Famagosta",
+        alt: "Sala riunioni con tavoli bianchi e poltrone, Superstudio Maxi Famagosta",
       },
       {
         src: "/assets/superstudio-maxi/strutture-acciaio-milano.webp",
-        alt: "Sala proiezioni con nuova struttura in acciaio, Superstudio Maxi Milano",
+        alt: "Sala vuota con pilastri, lucernari e soffitto a travi, Superstudio Maxi Milano",
       },
       {
         src: "/assets/superstudio-maxi/studio-ingegneria-brescia.webp",
-        alt: "Dettaglio strutturale interno del complesso Superstudio Maxi a Milano",
+        alt: "Salone vuoto con pilastri e copertura reticolare bianca, Superstudio Maxi Milano",
       },
       {
         src: "/assets/superstudio-maxi/strutture-acciaio-milano-brescia.webp",
-        alt: "Sala eventi con copertura in acciaio, Superstudio Maxi Famagosta",
+        alt: "Soppalco con scale e pilastri reticolari, Superstudio Maxi Famagosta",
       },
       {
         src: "/assets/superstudio-maxi/architettura-urbanistica-brescia.webp",
-        alt: "Sala proiezione del complesso Superstudio Maxi a Milano Famagosta",
+        alt: "Salone vuoto con pilastri reticolari e travature di copertura, Superstudio Maxi Famagosta",
       },
     ],
   },

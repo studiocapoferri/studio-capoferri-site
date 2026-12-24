@@ -18,18 +18,18 @@ import { ui } from "@/lib/ui";
 const sectionMedia: Record<string, { src: string; altIt: string; altEn: string }> = {
   "progettazione-strutturale": {
     src: "/assets/industriale/centro-raccolta-rifiuti-chiuduno/copertura-reticolare-cielo-blu-chiuduno.webp",
-    altIt: "Struttura reticolare in acciaio, progettazione strutturale Studio Capoferri",
-    altEn: "Steel lattice structure, structural design by Studio Capoferri",
+    altIt: "Struttura reticolare in acciaio del centro raccolta rifiuti a Chiuduno (BG)",
+    altEn: "Steel lattice structure at the waste collection centre in Chiuduno (BG)",
   },
   "urbanistica-architettura": {
     src: "/assets/superstudio-maxi/progettazione-industriale-ricettivo.webp",
-    altIt: "Pavimentazione degli spazi espositivi, Superstudio Maxi Famagosta",
-    altEn: "Flooring of the exhibition spaces, Superstudio Maxi Famagosta",
+    altIt: "Edificio bianco con ingresso, piazzale e albero in fiore, Superstudio Maxi Famagosta",
+    altEn: "White building with entrance, yard and flowering tree, Superstudio Maxi Famagosta",
   },
   "direzione-lavori": {
     src: "/assets/industriale/copertura-edificio-verniciatura-maranello/montaggio-copertura-spaziale-acciaio-verniciatura-maranello.webp",
-    altIt: "Montaggio copertura metallica in cantiere, direzione lavori strutturali",
-    altEn: "Steel canopy erection on site, structural construction supervision",
+    altIt: "Sollevamento e montaggio della copertura metallica, cantiere a Maranello (MO)",
+    altEn: "Lifting and erection of the steel canopy, construction site in Maranello (MO)",
   },
 };
 

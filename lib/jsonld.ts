@@ -324,7 +324,7 @@ export function aboutPageJsonLd(locale: SeoLocale = "it") {
     "@type": "AboutPage",
     "@id": `${url}#aboutpage`,
     url,
-    name: locale === "en" ? "Structural engineers in Northern Italy" : "Studio di progettazione strutturale",
+    name: locale === "en" ? "Structural engineering practice" : "Studio di progettazione strutturale",
     description:
       locale === "en"
         ? "Studio Capoferri structural engineers in Adro (Brescia): steel design, fabrication drawings and site support."

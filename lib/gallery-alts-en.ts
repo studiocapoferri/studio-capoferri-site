@@ -1,17 +1,17 @@
 /** English gallery/card alts keyed by image src. */
 export const galleryAltEnBySrc: Record<string, string> = {
   "/assets/residenza-privata-acciaio.webp":
-    "Private steel residence in Pollenza (MC), structural design by Studio Capoferri",
+    "Steel frame and roof beams of the villa in Pollenza (MC)",
   "/assets/progetto-superstudio.webp":
-    "Superstudio Village in Milan Bovisa, structural design of the building complex",
-  "/assets/residenziale/architettura-bergamo.webp": "Architectural volumes of the private steel residence in Pollenza (MC)",
-  "/assets/residenziale/ingegneria-civile-brescia.webp": "Steel structure erection for the residential villa in Pollenza (MC)",
-  "/assets/residenziale/ingegneria-urbanistica.webp": "Integrated steel villa design with landscape insertion in Pollenza (MC)",
-  "/assets/residenziale/progettazione-strutture-acciaio.webp": "Interiors with steel frame and large spans in the private Pollenza (MC) residence",
-  "/assets/residenziale/progettazione-strutture-acciaio-franciacorta.webp": "Construction detail of the steel load-bearing structure, Pollenza (MC) residence",
+    "Interior hall with white columns and lattice roof, Superstudio Village in Milan Bovisa",
+  "/assets/residenziale/architettura-bergamo.webp": "Steel frame under erection, with columns, beams and an aerial platform, villa in Pollenza (MC)",
+  "/assets/residenziale/ingegneria-civile-brescia.webp": "Erection of the steel frame on a concrete slab, villa in Pollenza (MC)",
+  "/assets/residenziale/ingegneria-urbanistica.webp": "Steel frame with roof beams and stair, villa in Pollenza (MC)",
+  "/assets/residenziale/progettazione-strutture-acciaio.webp": "View of the steel frame from the slab, with roof trusses and stair, villa in Pollenza (MC)",
+  "/assets/residenziale/progettazione-strutture-acciaio-franciacorta.webp": "Steel load-bearing frame on a slab, with stair and roof beams, villa in Pollenza (MC)",
   "/assets/residenziale/strutture-acciaio-bergamo.webp": "Steelwork during construction of the steel villa in Pollenza (MC)",
-  "/assets/residenziale/studio-ingegneria-architettura-adro.webp": "Construction site of the private steel residence in Pollenza (MC)",
-  "/assets/residenziale/villa-acciaio-lusso.webp": "Overview of the steel structure integrated into the Pollenza (MC) landscape",
+  "/assets/residenziale/studio-ingegneria-architettura-adro.webp": "Steel frame on a concrete slab, with workers and an aerial platform, villa in Pollenza (MC)",
+  "/assets/residenziale/villa-acciaio-lusso.webp": "Steel floor framing and stair, with the landscape beyond, villa in Pollenza (MC)",
   "/assets/residenziale/villa-acciaio-salsomaggiore/scavo-fondazioni-villa-acciaio-salsomaggiore.webp": "Excavation and ground preparation for foundations, steel villa in Salsomaggiore Terme (PR)",
   "/assets/residenziale/villa-acciaio-salsomaggiore/fondazioni-su-pali-villa-acciaio.webp": "Concrete pour for pile foundations, steel villa in Salsomaggiore Terme (PR)",
   "/assets/residenziale/villa-acciaio-salsomaggiore/murature-cemento-armato-seminterrato.webp": "Reinforced-concrete basement walls and stair core, Salsomaggiore Terme (PR)",
@@ -54,7 +54,7 @@ export const galleryAltEnBySrc: Record<string, string> = {
   "/assets/industriale/copertura-edificio-verniciatura-maranello/vista-interna-copertura-metallica-verniciatura-maranello.webp":
     "Interior view of the circular hollow-section space truss, Maranello (MO)",
   "/assets/industriale/capannone-erbusco/capannone-industriale-erbusco.webp": "Exterior view of the industrial steel building in Erbusco (BS)",
-  "/assets/industriale/capannone-erbusco/progettazione-strutture-adro.webp": "Structural design of the steel-framed industrial building, Erbusco (BS)",
+  "/assets/industriale/capannone-erbusco/progettazione-strutture-adro.webp": "Steel frame of the industrial building under construction, with cladding and roof, Erbusco (BS)",
   "/assets/industriale/capannone-erbusco/strutture-industriali-erbusco.webp": "Load-bearing steel frame of the industrial building in Erbusco (BS)",
   "/assets/industriale/capannone-erbusco/vista-capannone-erbusco.webp": "Overview of the steel production extension, industrial building in Erbusco (BS)",
   "/assets/industriale/capannone-erbusco/strutture-industriali.webp": "Detail of beams and structural connections in the Erbusco (BS) industrial building",
@@ -76,52 +76,52 @@ export const galleryAltEnBySrc: Record<string, string> = {
   "/assets/industriale/lamiere-da-getto-spinelli/campioni-collaboranti-area-esterna.webp":
     "Composite slab specimens cast in the outdoor area of the plant",
   "/assets/industriale/lamiere-da-getto-spinelli/getto-calcestruzzo-campioni-stabilimento.webp":
-    "Concrete casting on test specimens at the Spinelli plant in Adro (BS), Studio Capoferri",
+    "Concrete casting on test specimens at the Spinelli plant in Adro (BS)",
   "/assets/industriale/ampliamento-complesso-zootecnico/capriate-metalliche-grande-luce-complesso-zootecnico.webp":
     "Long-span steel trusses under erection, livestock complex in Castegnato (BS)",
   "/assets/industriale/ampliamento-complesso-zootecnico/carpenteria-metallica-basamento-cemento-zootecnico.webp":
     "Steelwork on a reinforced-concrete base, livestock complex in Castegnato (BS)",
   "/assets/industriale/ampliamento-complesso-zootecnico/vista-aerea-ampliamento-complesso-zootecnico.webp":
     "Aerial view of new steel trusses integrated with existing structures, Castegnato (BS)",
-  "/assets/industriale/centro-direzionale-provaglio-diseo/vista-generale-soppalco-centro-direzionale-provaglio-diseo.webp": "Overall view of the steel mezzanine integrated into the existing building, Provaglio d'Iseo (BS)",
+  "/assets/industriale/centro-direzionale-provaglio-diseo/vista-generale-soppalco-centro-direzionale-provaglio-diseo.webp": "Steel mezzanine frame under the precast roof, Provaglio d'Iseo (BS)",
   "/assets/industriale/centro-direzionale-provaglio-diseo/carpenteria-metallica-soppalco-provaglio-diseo.webp": "Steel mezzanine erection with structural connections and metal decking, Provaglio d'Iseo office centre (BS)",
   "/assets/industriale/centro-direzionale-provaglio-diseo/progettazione-strutture-acciaio-industriali.webp": "Roof opening and steelwork on the mezzanine level, Provaglio d'Iseo office centre (BS)",
   "/assets/industriale/centro-direzionale-provaglio-diseo/strutture-in-acciaio-soppalco-direzionale.webp": "Steel beams and trusses integrated into the existing structure, Provaglio d'Iseo mezzanine (BS)",
   "/assets/industriale/centro-direzionale-provaglio-diseo/vista-copertura-progettazione-acciaio.webp": "Underside view of the steel framing under erection, Provaglio d'Iseo office centre (BS)",
   "/assets/superstudio-village-entrata-esterno.webp": "External entrance of the Superstudio Village complex in Milan Bovisa",
-  "/assets/superstudio-village-struttura-acciaio.webp": "Detail of the prefabricated steel structure, Superstudio Village Milan",
+  "/assets/superstudio-village-struttura-acciaio.webp": "Empty hall with white columns and lattice roof, Superstudio Village Milan",
   "/assets/superstudio-village-vista-della-struttura.webp": "Facade and volumes of the Superstudio Village complex in Milan Bovisa",
-  "/assets/superstudio-village-pavimentazione-interni.webp": "Flooring and finishes of the interior spaces, Superstudio Village Milan",
+  "/assets/superstudio-village-pavimentazione-interni.webp": "Empty hall with dark floor, white columns and lattice roof, Superstudio Village Milan",
   "/assets/superstudio-village-ricerca-innovazione.webp": "Exterior render of the Superstudio Village complex in Milan Bovisa",
-  "/assets/superstudio-village-innovazione-tecnologica.webp": "Projection hall with load-bearing structure, Superstudio Village Milan",
-  "/assets/superstudio-village-acciaio-pre-fabbricato.webp": "Erection of the internal steel structure, Superstudio Village Milan",
+  "/assets/superstudio-village-innovazione-tecnologica.webp": "Hall with seats and a Superstudio screen, Superstudio Village Milan",
+  "/assets/superstudio-village-acciaio-pre-fabbricato.webp": "Interior hall with white columns and exposed lattice roof, Superstudio Village Milan",
   "/assets/superstudio-village-eventi.webp": "Event hall of the Superstudio Village complex in Milan Bovisa",
   "/assets/superstudio-village-sala-proiezione.webp": "Projection hall with steel roof structure, Superstudio Village Milan",
-  "/assets/superstudio-maxi/antincendio-adro.webp": "Interior lounge of the Superstudio Maxi complex in Milan Famagosta",
-  "/assets/superstudio-maxi/strutture-acciaio-lombardia.webp": "Exterior view of the industrial building reuse, Superstudio Maxi Famagosta",
-  "/assets/superstudio-maxi/ingegneria-urbanistica-franciacorta.webp": "Interior area with strengthened structures, Superstudio Maxi Milan",
-  "/assets/superstudio-maxi/progettazione-industriale-ricettivo.webp": "Flooring of the exhibition spaces, Superstudio Maxi Famagosta",
-  "/assets/superstudio-maxi/sicurezza-cantieri-franciacorta.webp": "Exterior render of the Superstudio Maxi complex in Milan Famagosta",
-  "/assets/superstudio-maxi/strutture-acciaio-milano.webp": "Projection hall with new steel structure, Superstudio Maxi Milan",
-  "/assets/superstudio-maxi/studio-ingegneria-brescia.webp": "Internal structural detail of the Superstudio Maxi complex in Milan",
-  "/assets/superstudio-maxi/strutture-acciaio-milano-brescia.webp": "Event hall with steel roof, Superstudio Maxi Famagosta",
-  "/assets/superstudio-maxi/architettura-urbanistica-brescia.webp": "Projection hall of the Superstudio Maxi complex in Milan Famagosta",
+  "/assets/superstudio-maxi/antincendio-adro.webp": "Meeting room with white chairs and a screen, Superstudio Maxi in Milan Famagosta",
+  "/assets/superstudio-maxi/strutture-acciaio-lombardia.webp": "Exterior facade with an open entrance, Superstudio Maxi Famagosta",
+  "/assets/superstudio-maxi/ingegneria-urbanistica-franciacorta.webp": "Roof with skylights and white lattice truss, Superstudio Maxi Milan",
+  "/assets/superstudio-maxi/progettazione-industriale-ricettivo.webp": "White building with entrance, yard and flowering tree, Superstudio Maxi Famagosta",
+  "/assets/superstudio-maxi/sicurezza-cantieri-franciacorta.webp": "Meeting room with white tables and armchairs, Superstudio Maxi Famagosta",
+  "/assets/superstudio-maxi/strutture-acciaio-milano.webp": "Empty hall with columns, skylights and a beamed ceiling, Superstudio Maxi Milan",
+  "/assets/superstudio-maxi/studio-ingegneria-brescia.webp": "Empty hall with columns and white lattice roof, Superstudio Maxi Milan",
+  "/assets/superstudio-maxi/strutture-acciaio-milano-brescia.webp": "Mezzanine with stairs and lattice columns, Superstudio Maxi Famagosta",
+  "/assets/superstudio-maxi/architettura-urbanistica-brescia.webp": "Empty hall with lattice columns and roof trusses, Superstudio Maxi Famagosta",
   "/assets/industriale/silos-metallici/silos-rossi-interni-stabilimento.webp":
-    "Red metal silos inside a plant, structural design for G.P. DI PIAZZON S.R.L.",
+    "Red metal silos inside a plant, G.P. DI PIAZZON S.R.L.",
   "/assets/industriale/silos-metallici/silos-dettaglio-campo.webp":
     "White metal silos on a steel frame inside a production plant, G.P. DI PIAZZON S.R.L.",
   "/assets/industriale/silos-metallici/silos-esterni-tre-unita.webp":
-    "Three outdoor metal silos on a concrete plinth, structural design by Studio Capoferri for G.P. DI PIAZZON S.R.L.",
+    "Three outdoor metal silos on a concrete plinth, G.P. DI PIAZZON S.R.L.",
   "/assets/industriale/silos-metallici/silos-esterni-montaggio-operai.webp":
     "Erection of outdoor metal silos with site crew, G.P. DI PIAZZON S.R.L.",
   "/assets/industriale/silos-metallici/silos-esterni-due-unita-tramonto.webp":
     "Two outdoor metal silos for industrial storage, G.P. DI PIAZZON S.R.L.",
   "/assets/industriale/silos-metallici/silos-esterni-tre-facciata.webp":
-    "Outdoor metal silos beside a plant facade, structural design by Studio Capoferri",
+    "Outdoor metal silos beside a plant facade, G.P. DI PIAZZON S.R.L.",
   "/assets/industriale/silos-metallici/silos-esterni-due-unita-scala.webp":
     "Metal silos with access ladder and safety railings, G.P. DI PIAZZON S.R.L.",
   "/assets/industriale/silos-metallici/silos-esterni-tre-cielo-blu.webp":
-    "Three outdoor metal silos, low-angle view, structural design for G.P. DI PIAZZON S.R.L.",
+    "Three outdoor metal silos, low-angle view, G.P. DI PIAZZON S.R.L.",
   "/assets/industriale/silos-metallici/silos-esterni-due-unita.webp":
     "Two outdoor metal silos on a concrete base, G.P. DI PIAZZON S.R.L.",
   "/assets/industriale/tralicci-pali-telecomunicazioni/montaggio-traliccio-reticolare-telecomunicazioni.webp":

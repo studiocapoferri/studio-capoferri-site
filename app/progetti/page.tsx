@@ -3,9 +3,9 @@ import { LocalizedProjectsPageContent } from "@/components/pages/LocalizedProjec
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Progetti strutturali",
+  title: "Ville, capannoni e spazi per eventi",
   description:
-    "Una galleria dei progetti realizzati dallo Studio Capoferri: strutture residenziali, industriali e ricettive, con sede ad Adro (BS).",
+    "Ville in acciaio, capannoni industriali e spazi per eventi progettati dallo studio ad Adro (BS).",
   path: "/progetti",
 });
 

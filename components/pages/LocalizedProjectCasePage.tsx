@@ -18,9 +18,9 @@ import { layoutContentMaxClass, layoutGutterXClass } from "@/lib/site";
 import { ui } from "@/lib/ui";
 
 const brandAltEnBySrc: Record<string, string> = {
-  "/assets/spinelli-logo.png": "Spinelli S.r.l. logo, Studio Capoferri client",
-  "/assets/clienti/gp-piazzon.webp": "G.P. DI PIAZZON S.R.L. logo, Studio Capoferri client",
-  "/assets/superstudio_logo.svg": "Superstudio Events logo, Studio Capoferri client",
+  "/assets/spinelli-logo.png": "Spinelli S.r.l. logo",
+  "/assets/clienti/gp-piazzon.webp": "G.P. DI PIAZZON S.R.L. logo",
+  "/assets/superstudio_logo.svg": "Superstudio Events logo",
 };
 
 function ExternalBrandMark({

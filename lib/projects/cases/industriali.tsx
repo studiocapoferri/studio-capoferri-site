@@ -110,7 +110,7 @@ export const industrialiCaseStudies = {
     externalBrand: {
       href: "https://spinellisrl.eu/",
       imageSrc: "/assets/spinelli-logo.png",
-      imageAlt: "Logo Spinelli S.r.l., cliente Studio Capoferri",
+      imageAlt: "Logo Spinelli S.r.l.",
     },
     body: (
       <>
@@ -273,9 +273,9 @@ export const industrialiCaseStudies = {
       metaDescription:
         "Extension of a heavy steel fabrication production area in Erbusco (BS): steel structure, overhead cranes, sandwich panels and fabrication drawings.",
       body: [
-        "Studio Capoferri handled the structural, architectural and planning design for the extension of the production area of a major heavy steel fabrication company in Erbusco (BS).",
-        "This was an advanced industrial engineering project aimed at maximising operational efficiency and safety in an intensive production environment. The building was conceived for heavy loads and complex workflows.",
-        "The extension delivers a more efficient and durable production area, in line with the requirements of the local industrial context.",
+        "Extension of the production area of a heavy steel fabrication company in Erbusco (BS). The studio handled structural, architectural and planning design.",
+        "The hall had to carry heavy loads and two overhead travelling cranes, with internal handling of the pieces.",
+        "Delivery covered the structural calculations, fabrication shop drawings and a sandwich-panel envelope for thermal and acoustic insulation.",
       ],
       bullets: [
         ["Steel primary structure", "strength and reliability for heavy industrial use."],
@@ -288,12 +288,11 @@ export const industrialiCaseStudies = {
     body: (
       <>
         <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
-          Lo Studio Capoferri ha curato la progettazione strutturale, architettonica e urbanistica per l&apos;ampliamento della zona
-          produttiva di un&apos;importante carpenteria metallica pesante a <strong>Erbusco (BS)</strong>.
+          Ampliamento della zona produttiva di una carpenteria metallica pesante a <strong>Erbusco (BS)</strong>. Lo
+          studio ha curato la progettazione strutturale, architettonica e urbanistica.
         </p>
         <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
-          Progetto di ingegneria industriale avanzata per massimizzare efficienza operativa e sicurezza in un contesto produttivo intensivo. Il capannone
-          è stato concepito per carichi pesanti e flussi di lavoro complessi.
+          Il capannone doveva reggere carichi pesanti e due carroponti, con la movimentazione interna dei pezzi.
         </p>
         <ul className="mb-6 list-none space-y-3 text-[0.95rem] text-[#333] sm:text-[1.02rem]">
           <li>
@@ -313,7 +312,8 @@ export const industrialiCaseStudies = {
           </li>
         </ul>
         <p className="copy-rhythm text-[0.98rem] text-[#444] sm:text-[1.05rem]">
-          L&apos;ampliamento offre una zona produttiva più efficiente e duratura, in armonia con il contesto industriale bresciano.
+          La consegna ha compreso i calcoli strutturali, i disegni d&apos;officina e l&apos;involucro in pannelli
+          sandwich per l&apos;isolamento termico e acustico.
         </p>
       </>
     ),
@@ -324,7 +324,7 @@ export const industrialiCaseStudies = {
       },
       {
         src: "/assets/industriale/capannone-erbusco/progettazione-strutture-adro.webp",
-        alt: "Progettazione strutturale del capannone con carpenteria metallica, Erbusco (BS)",
+        alt: "Telaio in acciaio del capannone in costruzione, con tamponamenti e copertura, Erbusco (BS)",
       },
       {
         src: "/assets/industriale/capannone-erbusco/strutture-industriali-erbusco.webp",
@@ -354,9 +354,9 @@ export const industrialiCaseStudies = {
       metaDescription:
         "Livestock complex extension in Castegnato (BS): large-span steel trusses, fast erection and integration with existing buildings.",
       body: [
-        "Working on existing structures requires a balance between structural constraints, logistics and continuity of operations. In the extension of this livestock complex in Castegnato (BS), the objective was to increase the covered area while ensuring maximum internal flexibility.",
-        "The solution focuses on the development of new steel trusses with a clear span of almost 16 metres. The absence of intermediate supports makes it possible to optimise the space for the operational needs of the sector.",
-        "Structural design is not only calculation. It is the tool that transforms the client's requirements into practical construction solutions.",
+        "Extension of an operating livestock complex in Castegnato (BS). The aim was to increase the covered area while the existing buildings stayed in use.",
+        "The constraint was a clear span of almost 16 metres, with no intermediate supports, tied into the existing structure and suited to an aggressive environment.",
+        "The new steel trusses were designed for fast erection. Fabrication and erection were carried out with Tecnoprogetti S.r.l.",
       ],
       bullets: [
         ["Efficiency", "large clear spans covered with optimised profiles."],
@@ -368,13 +368,12 @@ export const industrialiCaseStudies = {
     body: (
       <>
         <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
-          Intervenire sull&apos;esistente richiede equilibrio tra vincoli strutturali, logistica e continuità dell&apos;attività. Nel progetto di
-          ampliamento di questo complesso zootecnico a <strong>Castegnato (BS)</strong>, l&apos;obiettivo era aumentare la superficie coperta e
-          garantire la massima flessibilità interna.
+          Ampliamento di un complesso zootecnico in attività a <strong>Castegnato (BS)</strong>. L&apos;obiettivo era
+          aumentare la superficie coperta mantenendo in uso gli edifici esistenti.
         </p>
         <p className="copy-rhythm mb-6 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
-          La soluzione si concentra sullo sviluppo di nuove capriate metalliche con una luce libera di quasi{" "}
-          <strong>16 metri</strong>. L&apos;assenza di sostegni intermedi permette di ottimizzare gli spazi per le esigenze operative del settore.
+          Il vincolo era una luce libera di quasi <strong>16 metri</strong>, senza sostegni intermedi, innestata sulle
+          strutture preesistenti e adatta a un ambiente aggressivo.
         </p>
         <ul className="mb-6 list-none space-y-3 text-[0.95rem] text-[#333] sm:text-[1.02rem]">
           <li>
@@ -391,7 +390,8 @@ export const industrialiCaseStudies = {
           </li>
         </ul>
         <p className="copy-rhythm text-[0.98rem] text-[#444] sm:text-[1.05rem]">
-          Le capriate da 16 m coprono la luce senza appoggi intermedi, come richiesto dall&apos;uso dell&apos;impianto.
+          Le nuove capriate metalliche sono state progettate per un montaggio rapido. Fabbricazione e posa sono state
+          eseguite con Tecnoprogetti S.r.l.
         </p>
       </>
     ),
@@ -435,7 +435,7 @@ export const industrialiCaseStudies = {
     externalBrand: {
       href: "https://www.tecnoprogetti.org/",
       imageSrc: "/assets/clienti/tecnoprogetti.webp",
-      imageAlt: "Logo Tecnoprogetti, cliente Studio Capoferri",
+      imageAlt: "Logo Tecnoprogetti",
     },
     body: (
       <>
@@ -527,7 +527,7 @@ export const industrialiCaseStudies = {
     externalBrand: {
       href: "https://gpdipiazzon.it/",
       imageSrc: "/assets/clienti/gp-piazzon.webp",
-      imageAlt: "Logo G.P. DI PIAZZON S.R.L., cliente Studio Capoferri",
+      imageAlt: "Logo G.P. DI PIAZZON S.R.L.",
       imageClassName: "max-h-28 sm:max-h-32",
     },
     body: (
@@ -581,7 +581,7 @@ export const industrialiCaseStudies = {
     gallery: [
       {
         src: "/assets/industriale/silos-metallici/silos-rossi-interni-stabilimento.webp",
-        alt: "Silos metallici rossi in stabilimento, progettazione strutturale per G.P. DI PIAZZON S.R.L.",
+        alt: "Silos metallici rossi in stabilimento, G.P. DI PIAZZON S.R.L.",
       },
       {
         src: "/assets/industriale/silos-metallici/silos-dettaglio-campo.webp",
@@ -589,7 +589,7 @@ export const industrialiCaseStudies = {
       },
       {
         src: "/assets/industriale/silos-metallici/silos-esterni-tre-unita.webp",
-        alt: "Tre silos metallici esterni su basamento in calcestruzzo, progetto strutturale Studio Capoferri per G.P. DI PIAZZON S.R.L.",
+        alt: "Tre silos metallici esterni su basamento in calcestruzzo, G.P. DI PIAZZON S.R.L.",
       },
       {
         src: "/assets/industriale/silos-metallici/silos-esterni-montaggio-operai.webp",
@@ -601,7 +601,7 @@ export const industrialiCaseStudies = {
       },
       {
         src: "/assets/industriale/silos-metallici/silos-esterni-tre-facciata.webp",
-        alt: "Silos metallici esterni a fianco dello stabilimento, progettazione strutturale Studio Capoferri",
+        alt: "Silos metallici esterni a fianco dello stabilimento, G.P. DI PIAZZON S.R.L.",
       },
       {
         src: "/assets/industriale/silos-metallici/silos-esterni-due-unita-scala.webp",
@@ -613,7 +613,7 @@ export const industrialiCaseStudies = {
       },
       {
         src: "/assets/industriale/silos-metallici/silos-esterni-tre-cielo-blu.webp",
-        alt: "Tre silos metallici esterni, vista dal basso, progetto strutturale per G.P. DI PIAZZON S.R.L.",
+        alt: "Tre silos metallici esterni, vista dal basso, G.P. DI PIAZZON S.R.L.",
       },
     ],
   },

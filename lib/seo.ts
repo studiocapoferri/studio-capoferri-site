@@ -85,7 +85,7 @@ const englishStaticMetadata: Record<string, BaseMetadataInput> = {
   "": {
     title: "Structural engineers in Northern Italy",
     description:
-      "Structural engineers in Adro near Brescia for steel buildings in Northern Italy: calculations, shop drawings and site support. Discussions in English.",
+      "Structural engineers in Adro near Brescia: steel, reinforced concrete and masonry, with calculations, shop drawings and site support. Discussions in English.",
     path: "/",
     keywords: [
       "structural engineer Northern Italy",
@@ -96,7 +96,7 @@ const englishStaticMetadata: Record<string, BaseMetadataInput> = {
     ],
   },
   "chi-siamo": {
-    title: "Structural engineers in Northern Italy",
+    title: "Structural engineering practice",
     description:
       "Structural engineers in Adro near Brescia for GCs and design offices: steel, reinforced concrete and masonry, with site support across Northern Italy.",
     path: "/chi-siamo",
@@ -122,9 +122,9 @@ const englishStaticMetadata: Record<string, BaseMetadataInput> = {
     ],
   },
   progetti: {
-    title: "Steel structure projects in Northern Italy",
+    title: "Steel villas, halls and event venues",
     description:
-      "Projects by structural engineers in Northern Italy: steel houses, industrial halls, crane buildings and event venues across Lombardy.",
+      "Steel villas, industrial halls and event venues designed by the practice in Adro, near Brescia.",
     path: "/progetti",
     keywords: [
       "structural engineer Italy projects",

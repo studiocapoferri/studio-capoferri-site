@@ -360,7 +360,7 @@ export function ProjectImageLightbox({ images, className = "" }: Props) {
               <span className="photo-alive reveal-beam absolute inset-0">
                 <Image
                   src={img.src}
-                  alt=""
+                  alt={img.alt}
                   fill
                   className="object-cover"
                   sizes="78vw"
@@ -383,7 +383,7 @@ export function ProjectImageLightbox({ images, className = "" }: Props) {
               <span className="photo-alive reveal-beam absolute inset-0">
                 <Image
                   src={img.src}
-                  alt=""
+                  alt={img.alt}
                   fill
                   className="object-cover"
                   sizes="(min-width:1024px) 33vw, 50vw"

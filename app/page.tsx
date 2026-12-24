@@ -8,7 +8,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "Ingegnere strutturista a Brescia",
   description:
-    "Ingegnere strutturista a Brescia e in provincia: strutture in acciaio, capannoni e sopraelevazioni. Sede ad Adro (BS). Oltre 40 anni di esperienza.",
+    "Ingegnere strutturista a Brescia e in provincia: calcolo di acciaio, cemento armato e muratura. Sede ad Adro (BS). Oltre 40 anni di esperienza.",
   path: "/",
 });
 

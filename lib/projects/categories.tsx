@@ -29,10 +29,10 @@ export const projectCategories: Record<
     cases: [
       {
         slug: "villa-acciaio-pollenza",
-        title: "Residenza privata - Pollenza (MC)",
-        caption: "Residenza privata - Pollenza (MC)",
+        title: "Villa in acciaio - Pollenza (MC)",
+        caption: "Villa in acciaio - Pollenza (MC)",
         cover: "/assets/residenza-privata-acciaio.webp",
-        alt: "Residenza privata in acciaio a Pollenza (MC), progettazione strutturale Studio Capoferri",
+        alt: "Telaio e travi di copertura in acciaio della villa a Pollenza (MC)",
         href: "/progetti/residenziali/villa-acciaio-pollenza",
       },
       {
@@ -78,7 +78,7 @@ export const projectCategories: Record<
         caption: "Tralicci e pali per telecomunicazioni",
         cover:
           "/assets/industriale/tralicci-pali-telecomunicazioni/montaggio-traliccio-reticolare-telecomunicazioni.webp",
-        alt: "Montaggio di traliccio reticolare in acciaio per telecomunicazioni, progettazione strutturale Studio Capoferri",
+        alt: "Montaggio di traliccio reticolare in acciaio per telecomunicazioni",
         href: "/progetti/industriali/tralicci-pali-telecomunicazioni",
       },
       {
@@ -86,7 +86,7 @@ export const projectCategories: Record<
         title: "Silos metallici",
         caption: "Silos metallici",
         cover: "/assets/industriale/silos-metallici/silos-rossi-interni-stabilimento.webp",
-        alt: "Silos metallici progettati per G.P. DI PIAZZON S.R.L., Studio Capoferri",
+        alt: "Silos metallici rossi in stabilimento, G.P. DI PIAZZON S.R.L.",
         href: "/progetti/industriali/silos-metallici",
       },
       {
@@ -95,7 +95,7 @@ export const projectCategories: Record<
         caption: "Centro raccolta rifiuti - Chiuduno (BG)",
         cover:
           "/assets/industriale/centro-raccolta-rifiuti-chiuduno/copertura-reticolare-cielo-blu-chiuduno.webp",
-        alt: "Struttura reticolare in acciaio del centro raccolta rifiuti a Chiuduno (BG) - Studio Capoferri",
+        alt: "Struttura reticolare in acciaio del centro raccolta rifiuti a Chiuduno (BG)",
         href: "/progetti/industriali/centro-raccolta-rifiuti-chiuduno",
       },
       {
@@ -104,7 +104,7 @@ export const projectCategories: Record<
         caption: "Tettoia reticolare - Maranello (MO)",
         cover:
           "/assets/industriale/copertura-edificio-verniciatura-maranello/struttura-reticolare-grande-luce-edificio-verniciatura-maranello.webp",
-        alt: "Tettoia reticolare in acciaio a grande luce a Maranello (MO) - Studio Capoferri",
+        alt: "Tettoia reticolare in acciaio a grande luce a Maranello (MO)",
         href: "/progetti/industriali/copertura-edificio-verniciatura-maranello",
       },
       {
@@ -112,7 +112,7 @@ export const projectCategories: Record<
         title: "Capannone industriale - Erbusco (BS)",
         caption: "Capannone industriale - Erbusco (BS)",
         cover: "/assets/industriale/capannone-erbusco/progettazione-strutture-adro.webp",
-        alt: "Capannone industriale in acciaio a Erbusco (BS), progettazione strutturale Studio Capoferri",
+        alt: "Telaio in acciaio del capannone in costruzione, con tamponamenti e copertura, Erbusco (BS)",
         href: "/progetti/industriali/capannone-erbusco",
       },
       {
@@ -128,7 +128,7 @@ export const projectCategories: Record<
         title: "Centro direzionale - Provaglio d'Iseo (BS)",
         caption: "Centro direzionale - Provaglio d'Iseo (BS)",
         cover: "/assets/industriale/centro-direzionale-provaglio-diseo/vista-generale-soppalco-centro-direzionale-provaglio-diseo.webp",
-        alt: "Soppalco in carpenteria metallica in fase di montaggio, centro direzionale a Provaglio d'Iseo (BS)",
+        alt: "Telaio del soppalco in acciaio sotto la copertura prefabbricata, Provaglio d'Iseo (BS)",
         href: "/progetti/industriali/centro-direzionale-provaglio-diseo",
       },
       {
@@ -163,7 +163,7 @@ export const projectCategories: Record<
         title: "Superstudio Village - Milano Bovisa",
         caption: "Superstudio Village - Milano Bovisa",
         cover: "/assets/progetto-superstudio.webp",
-        alt: "Superstudio Village a Milano Bovisa, progettazione strutturale del complesso edilizio",
+        alt: "Sala interna con pilastri bianchi e copertura reticolare, Superstudio Village a Milano Bovisa",
         href: "/progetti/ricettivi/superstudio-village",
       },
       {
@@ -171,7 +171,7 @@ export const projectCategories: Record<
         title: "Superstudio Maxi - Famagosta",
         caption: "Superstudio Maxi - Famagosta",
         cover: "/assets/superstudio-maxi/antincendio-adro.webp",
-        alt: "Superstudio Maxi a Milano Famagosta, recupero strutturale di capannone industriale",
+        alt: "Sala riunioni con sedie bianche e schermo, Superstudio Maxi a Milano Famagosta",
         href: "/progetti/ricettivi/superstudio-maxi",
       },
     ],
