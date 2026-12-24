@@ -16,9 +16,9 @@ const sizeClass: Record<string, string> = {
   tecnoprogetti: "h-14 max-sm:h-8",
   "fonderie-ariotti": "h-14 max-sm:h-8",
   "pb-srl": "h-14 max-sm:h-9",
-  "gp-piazzon": "h-14 max-sm:h-9",
+  "gp-piazzon": "h-16 max-sm:h-10",
   superstudio: "h-12 max-sm:h-7",
-  baroni: "h-14 max-sm:h-9",
+  baroni: "h-16 max-sm:h-10",
   steelera: "h-12 max-sm:h-7",
   spinelli: "h-11 max-sm:h-6",
   muzzolon: "h-24 max-sm:h-14",
@@ -39,6 +39,8 @@ const opticalClass: Record<string, string> = {
 /** Wider cap for tall/square marks so height can actually grow. */
 const maxWidthClass: Record<string, string> = {
   muzzolon: "max-w-[12rem] max-sm:max-w-[8.5rem]",
+  tecnoprogetti: "max-w-[12.25rem] max-sm:max-w-[7.75rem]",
+  tecnosida: "max-w-[12.75rem] max-sm:max-w-[7.5rem]",
 };
 
 /**
