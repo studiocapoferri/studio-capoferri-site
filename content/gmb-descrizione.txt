@@ -48,48 +48,7 @@ URL
 https://www.studiocapoferri.eu/
 
 ───────────────────────────────────────────────────────────────
-4) POST GMB — auguri di Natale e fine anno
-───────────────────────────────────────────────────────────────
-
-TITOLO
-Buone feste dallo Studio Capoferri
-
-TESTO
-Grazie a clienti, imprese, carpenterie e colleghi che quest’anno hanno lavorato con noi: dal calcolo ai disegni d’officina, fino al cantiere.
-
-Vi auguriamo un Natale sereno e un nuovo anno di lavoro chiaro e ben fatto.
-
-Buone feste da Studio Capoferri, Adro (BS).
-
-CTA
-Visita il sito
-URL
-https://www.studiocapoferri.eu/
-
-───────────────────────────────────────────────────────────────
-5) POST GMB — tralicci e pali per telecomunicazioni
-───────────────────────────────────────────────────────────────
-
-TITOLO
-Tralicci e pali in acciaio per telecomunicazioni
-
-TESTO
-Abbiamo curato la progettazione strutturale di tralicci reticolari e pali metallici per antenne e apparecchiature di trasmissione, installati a terra e sulle coperture di edifici esistenti.
-
-Su strutture così snelle contano il vento, i carichi delle apparecchiature in quota e gli spostamenti in sommità: da questi dipendono funzionamento e allineamento dei sistemi.
-
-Dalla carpenteria in officina alle fondazioni, fino al montaggio.
-
-CTA
-Scopri il progetto
-URL
-https://www.studiocapoferri.eu/progetti/industriali/tralicci-pali-telecomunicazioni/
-
-FOTO (consigliate)
-Montaggio traliccio in cantiere · traliccio completo in copertura · fondazione e ancoraggi · carpenteria in officina
-
-───────────────────────────────────────────────────────────────
-6) NAP / ORARI (allineati al sito)
+4) NAP / ORARI (allineati al sito)
 ───────────────────────────────────────────────────────────────
 Via Piave 35, 25030 Adro (BS)
 +39 030 7357263
