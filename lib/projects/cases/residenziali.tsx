@@ -202,9 +202,9 @@ export const residenzialiCaseStudies = {
     body: (
       <>
         <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
-          Casa in acciaio in <strong>Brianza</strong>. Studio Capoferri ha curato la progettazione strutturale della
-          carpenteria metallica di un intervento residenziale: telaio portante, solai con lamiera grecata e armatura, nodi
-          bullonati e dettaglio delle connessioni.
+          Studio Capoferri ha curato la progettazione strutturale della carpenteria metallica di un intervento
+          residenziale: telaio portante, solai con lamiera grecata e armatura, nodi bullonati e dettaglio delle
+          connessioni.
         </p>
         <p className="copy-rhythm mb-4 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
           Il cantiere è in un contesto abitato, accanto a un edificio esistente. Contano la precisione di montaggio, la
