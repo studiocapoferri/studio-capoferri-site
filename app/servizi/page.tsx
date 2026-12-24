@@ -3,9 +3,9 @@ import { LocalizedServicesPageContent } from "@/components/pages/LocalizedServic
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Progettazione strutturale e disegni d'officina",
+  title: "Calcolo strutturale e direzione lavori",
   description:
-    "Progettazione strutturale per imprese generali e general contractor: direzione lavori, disegni d'officina, sicurezza cantieri a Brescia e in Lombardia.",
+    "Calcolo di strutture in acciaio, cemento armato e muratura: disegni d'officina e direzione lavori strutturale a Brescia e in Lombardia.",
   path: "/servizi",
   keywords: [
     "progettazione strutturale imprese generali",

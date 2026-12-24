@@ -3,9 +3,9 @@ import { LocalizedAboutPageContent } from "@/components/pages/LocalizedAboutPage
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Lo studio",
+  title: "Studio di progettazione strutturale",
   description:
-    "Studio strutturale ad Adro (BS) per imprese generali e studi tecnici: acciaio, disegni d'officina, direzione lavori.",
+    "Studio strutturale ad Adro (BS) per imprese generali e studi tecnici: calcolo di acciaio, cemento armato e muratura, direzione lavori.",
   path: "/chi-siamo",
 });
 

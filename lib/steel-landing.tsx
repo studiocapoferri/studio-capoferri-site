@@ -133,7 +133,7 @@ export const steelLandingBergamo: SteelLandingConfig = {
     "NTC 2018 strutture metalliche",
   ],
   ogImage: "/assets/residenziale/strutture-acciaio-bergamo.webp",
-  h1: "Strutture in acciaio in provincia di Bergamo",
+  h1: "Ingegnere strutturista a Bergamo e in provincia",
   introLead:
     "Progettiamo in tutta la provincia di Bergamo: città, hinterland, Isola, pianura, Val Seriana e Val Brembana. Ville e sopraelevazioni, capannoni e carpenteria. La sede è ad Adro, a ridosso del confine: il sopralluogo è in provincia, il calcolo in studio.",
   process:

@@ -86,6 +86,7 @@ export const residenzialiCaseStudies = {
         "Studio Capoferri handled the structural side of a steel residential building in Salsomaggiore Terme (PR), from the design stage through construction.",
         "Poor ground conditions required a dedicated solution from the very beginning: a system of piled foundations defined from the early stages in line with the mixed reinforced-concrete and steel structure planned above ground.",
         "Above the concrete base, with a partially buried lower floor and the stair core, rises the steel frame of the first floor and the roof, designed to accommodate a complete surface of photovoltaic panels.",
+        "On site the sequence was foundations, then the reinforced-concrete basement walls and stair core, then the slab that carries the steel frame. After erection, dry walls with high-density mineral wool, services and finishes ran in parallel, including setting-out on the terrace cantilevers.",
       ],
       bullets: [
         ["Piled foundations", "a targeted solution for poor soil conditions."],
@@ -106,6 +107,11 @@ export const residenzialiCaseStudies = {
         <p className="copy-rhythm mb-6 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
           Sul basamento in calcestruzzo, con piano seminterrato parzialmente contro terra e nucleo del vano scala, si eleva il telaio in acciaio del
           piano primo e della copertura, progettata per accogliere una superficie integrale di pannelli fotovoltaici.
+        </p>
+        <p className="copy-rhythm mb-6 text-[0.98rem] text-[#444] sm:text-[1.05rem]">
+          In cantiere la sequenza è stata: fondazioni, murature in cemento armato del seminterrato e del nucleo scala, solaio
+          di imposta del telaio in acciaio. Dopo il montaggio, pareti a secco con lana minerale, impianti e finiture sono
+          andati avanti in parallelo, comprese le tracciature sui terrazzi a sbalzo.
         </p>
         <ul className="list-none space-y-3 text-[0.95rem] text-[#333] sm:text-[1.02rem]">
           <li>

@@ -44,7 +44,7 @@ export const steelLandingCopyEn = {
       ] as const,
     },
     bergamo: {
-      h1: "Steel structures across the Bergamo province",
+      h1: "Structural engineer in Bergamo",
       introLead:
         "We design across the whole Bergamo province: the city, hinterland, Isola, the plain, Val Seriana and Val Brembana. Steel houses and vertical extensions, halls and fabrication drawings. The office is in Adro, on the provincial border: we visit the site in the province; calculation stays in the studio.",
       process:

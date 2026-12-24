@@ -96,9 +96,9 @@ const englishStaticMetadata: Record<string, BaseMetadataInput> = {
     ],
   },
   "chi-siamo": {
-    title: "Structural engineers in Adro near Brescia",
+    title: "Structural engineers in Northern Italy",
     description:
-      "Structural engineers in Adro near Brescia for GCs and design offices: steel buildings, shop drawings and site support across Northern Italy.",
+      "Structural engineers in Adro near Brescia for GCs and design offices: steel, reinforced concrete and masonry, with site support across Northern Italy.",
     path: "/chi-siamo",
     keywords: [
       "structural engineering practice Italy",
@@ -108,9 +108,9 @@ const englishStaticMetadata: Record<string, BaseMetadataInput> = {
     ],
   },
   servizi: {
-    title: "Structural engineers for steel design and shop drawings",
+    title: "Structural calculation and site supervision",
     description:
-      "Structural engineers in Northern Italy for GCs: steel design to NTC and Eurocodes, shop drawings, construction supervision and site safety.",
+      "Structural calculation for steel, reinforced concrete and masonry: shop drawings and structural site supervision in Northern Italy.",
     path: "/servizi",
     keywords: [
       "structural engineer Italy",

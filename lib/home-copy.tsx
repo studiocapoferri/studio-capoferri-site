@@ -64,13 +64,6 @@ export const homeCopy = {
             when the commission needs them.
           </>
         ),
-        textMobile: (
-          <>
-            <strong>Studio Capoferri</strong> is a practice of structural engineers in Adro, near Brescia, Italy. For
-            more than forty years we have designed steel, reinforced-concrete and masonry structures across Franciacorta
-            and Northern and North-Central Italy.
-          </>
-        ),
         image: "struttura",
       },
       {

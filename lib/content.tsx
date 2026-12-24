@@ -22,13 +22,6 @@ export const homeChiSiamo: { title: string; blocks: homeChiSiamoBlock[] } = {
           richiede.
         </>
       ),
-      textMobile: (
-        <>
-          <strong>Studio Capoferri</strong> è uno studio di progettazione strutturale ad Adro (Brescia), Italia. Da oltre
-          quarant&apos;anni progettiamo strutture in acciaio, cemento armato e muratura in Franciacorta e nel Nord e Centro
-          Italia.
-        </>
-      ),
       image: "struttura",
     },
     {
@@ -39,12 +32,6 @@ export const homeChiSiamo: { title: string; blocks: homeChiSiamoBlock[] } = {
           carpenterie, interventi su esistenti.
           Sede ad Adro; commesse in Lombardia (Brescia, Bergamo, Milano) e nelle regioni vicine. Progettazione antincendio
           quando serve.
-        </>
-      ),
-      textMobile: (
-        <>
-          Residenziale e industriale: ville in acciaio, capannoni, silos, tralicci, sopraelevazioni, carpenterie. Lombardia e
-          Nord-Centro Italia. Antincendio quando serve.
         </>
       ),
       image: "cantiere",

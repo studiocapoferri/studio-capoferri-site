@@ -113,8 +113,8 @@ export const offeredServices = [
     path: "/servizi/#urbanistica-architettura",
   },
   {
-    nameIt: "Direzione lavori",
-    nameEn: "Construction supervision",
+    nameIt: "Direzione lavori strutturale",
+    nameEn: "Structural site supervision",
     descriptionIt: "Supervisione tecnica, assistenza in cantiere, verifiche strutturali e relazioni tecniche.",
     descriptionEn: "Technical supervision, site support, structural assessments and technical reports.",
     path: "/servizi/#direzione-lavori",
@@ -324,7 +324,7 @@ export function aboutPageJsonLd(locale: SeoLocale = "it") {
     "@type": "AboutPage",
     "@id": `${url}#aboutpage`,
     url,
-    name: locale === "en" ? "Structural engineers in Northern Italy" : "Lo studio",
+    name: locale === "en" ? "Structural engineers in Northern Italy" : "Studio di progettazione strutturale",
     description:
       locale === "en"
         ? "Studio Capoferri structural engineers in Adro (Brescia): steel design, fabrication drawings and site support."
@@ -359,11 +359,11 @@ export function servicesPageJsonLd(locale: SeoLocale = "it") {
     "@type": "CollectionPage",
     "@id": `${pageUrl("/servizi", locale)}#services`,
     url: pageUrl("/servizi", locale),
-    name: locale === "en" ? "Structural design and shop drawings" : "Progettazione strutturale e disegni d'officina",
+    name: locale === "en" ? "Structural calculation and site supervision" : "Calcolo strutturale e direzione lavori",
     description:
       locale === "en"
-        ? "Structural engineers in Northern Italy: steel design, fabrication shop drawings, construction supervision and site safety."
-        : "Progettazione strutturale, direzione lavori, sicurezza cantieri, architettura e servizi tecnici di Studio Capoferri.",
+        ? "Structural calculation for steel, reinforced concrete and masonry, shop drawings and structural site supervision."
+        : "Calcolo di strutture in acciaio, cemento armato e muratura, disegni d'officina e direzione lavori strutturale.",
     inLanguage: locale === "en" ? "en" : "it",
     isPartOf: { "@id": `${site.url}/#website` },
     about: { "@id": organizationId() },

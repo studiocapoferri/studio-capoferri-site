@@ -130,6 +130,8 @@ const localBusinessJsonLd = {
   knowsAbout: [
     "Structural engineering",
     "Steel structures",
+    "Reinforced concrete structures",
+    "Masonry structures",
     "Telecommunications towers",
     "Lattice towers",
     "Antenna support structures",
@@ -147,6 +149,8 @@ const localBusinessJsonLd = {
     "Progettazione strutturale",
     "Modellazione BIM",
     "Strutture in acciaio",
+    "Cemento armato",
+    "Muratura",
     "Tralicci e pali per telecomunicazioni",
     "Disegni costruttivi d'officina",
     "Architettura",

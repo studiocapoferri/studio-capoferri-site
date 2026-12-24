@@ -1,7 +1,7 @@
 export const servicesCopy = {
   it: {
-    title: "Progettazione strutturale e disegni d'officina",
-    lead: "Dal calcolo alla messa in opera: strutture in acciaio, cemento armato e muratura, architettura e pratiche quando servono, direzione lavori e sicurezza di cantiere.",
+    title: "Calcolo strutturale e direzione lavori",
+    lead: "Dal calcolo alla messa in opera: strutture in acciaio, cemento armato e muratura, architettura e pratiche quando servono, direzione lavori strutturale e sicurezza di cantiere.",
     fabricatorsNote: "Per carpenterie metalliche e officine EN 1090 vedi",
     gcNote: "Per general contractor e imprese generali in Lombardia vedi",
     internationalNote: "Per partner UE e clienti esteri vedi",
@@ -10,7 +10,7 @@ export const servicesCopy = {
         id: "progettazione-strutturale",
         heading: "Progettazione strutturale",
         paragraphs: [
-          "Progettiamo edifici e carpenterie per imprese generali e committenze civili e industriali: ville, capannoni, silos metallici, tralicci e pali per telecomunicazioni, sopraelevazioni, ampliamenti, interventi su esistenti. Riferimento normativo: NTC ed Eurocodici. Dove serve, consegniamo anche i disegni costruttivi d'officina per la fabbricazione e il montaggio.",
+          "Calcoliamo strutture in acciaio, cemento armato e muratura per imprese generali e committenze civili e industriali: ville, capannoni, silos metallici, tralicci e pali per telecomunicazioni, sopraelevazioni, ampliamenti, interventi su esistenti. Riferimento normativo: NTC ed Eurocodici. Dove serve, consegniamo i disegni costruttivi d'officina. Dopo il calcolo seguiamo la direzione lavori strutturale.",
         ],
         items: [
           [
@@ -95,9 +95,9 @@ export const servicesCopy = {
       },
       {
         id: "direzione-lavori",
-        heading: "Direzione lavori e consulenza",
+        heading: "Direzione lavori strutturale",
         paragraphs: [
-          "Restiamo in cantiere dopo il calcolo: montaggio, varianti, verifiche su esistenti, atti tecnici.",
+          "Restiamo in cantiere dopo il calcolo: montaggio, varianti, verifiche su esistenti, atti tecnici. La direzione lavori strutturale vale per acciaio, cemento armato e muratura.",
         ],
         items: [
           [
@@ -181,6 +181,10 @@ export const servicesCopy = {
     faqHeading: "Domande frequenti",
     faq: [
       [
+        "Calcolate anche cemento armato e muratura?",
+        "Sì. Il calcolo strutturale copre acciaio, cemento armato e muratura, secondo NTC ed Eurocodici, su opere nuove e su edifici esistenti.",
+      ],
+      [
         "Fate CSP e CSE?",
         "Sì. Coordinamento della sicurezza in progettazione (CSP) e in esecuzione (CSE) per cantieri in Italia: piani di sicurezza, interferenze, interfaccia con impresa e committenza.",
       ],
@@ -209,8 +213,8 @@ export const servicesCopy = {
     ctaDescription: "Oggetto, tempi e vincoli dell'intervento.",
   },
   en: {
-    title: "Structural engineers for steel design and shop drawings",
-    lead: "From analysis to erection: steel, reinforced concrete and masonry, architecture and filings when needed, site supervision and construction safety.",
+    title: "Structural calculation and site supervision",
+    lead: "From calculation to erection: steel, reinforced concrete and masonry, architecture and filings when needed, structural site supervision and construction safety.",
     fabricatorsNote: "For steel fabricators and EN 1090 workshops, see",
     gcNote: "For general contractors working in Northern Italy, see",
     internationalNote: "For overseas partners and EU fabricators, see",
@@ -219,7 +223,7 @@ export const servicesCopy = {
         id: "progettazione-strutturale",
         heading: "Structural design",
         paragraphs: [
-          "We design buildings and steelwork for civil and industrial commissions: houses, halls, metal silos, telecom towers and poles, vertical extensions, additions, work on existing fabric. Design is to NTC and Eurocodes. Where required, we also deliver fabrication shop drawings for workshop and erection.",
+          "We calculate steel, reinforced concrete and masonry structures for civil and industrial commissions: houses, halls, metal silos, telecom towers and poles, vertical extensions, additions, work on existing fabric. Design is to NTC and Eurocodes. Where required, we deliver fabrication shop drawings. After the calculation we follow structural site supervision.",
         ],
         items: [
           [
@@ -304,9 +308,9 @@ export const servicesCopy = {
       },
       {
         id: "direzione-lavori",
-        heading: "Construction supervision and consultancy",
+        heading: "Structural site supervision",
         paragraphs: [
-          "We stay on site after the calculation: erection, changes, checks on existing buildings, technical reports.",
+          "We stay on site after the calculation: erection, changes, checks on existing buildings, technical reports. Structural site supervision covers steel, reinforced concrete and masonry.",
         ],
         items: [
           [
@@ -389,6 +393,10 @@ export const servicesCopy = {
     ],
     faqHeading: "Questions",
     faq: [
+      [
+        "Do you also calculate reinforced concrete and masonry?",
+        "Yes. Structural calculation covers steel, reinforced concrete and masonry, to NTC and Eurocodes, for new works and existing buildings.",
+      ],
       [
         "Do you offer CSP and CSE?",
         "Yes. Safety coordination in design (CSP) and on site (CSE) for works in Italy: safety plans, interference management and the interface with contractor and client.",
